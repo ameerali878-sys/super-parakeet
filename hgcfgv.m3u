@@ -1,0 +1,1321 @@
+#EXTM3U
+#EXTINF:0 tvg-name="TV Club George Wassouf" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/070df7ff31dde0a7a574666ee67970f9.jpg",TV Club George Wassouf
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73972.ts
+#EXTINF:0 tvg-name="TV Club Fairouz" group-title="TV Club" tvg-logo="https://images.seeklogo.com/logo-png/50/1/fairouz-arabic-diva-logo-png_seeklogo-507316.png",TV Club Fairouz
+http://38.cie-eg.com:80/live/pvr2001/26875326875/59959.ts
+#EXTINF:0 tvg-name="TV Club Halim" group-title="TV Club" tvg-logo="http://87.cie-eg.com:80/images/15ec921991b8d0012583575434a0c4bc.png",TV Club Halim
+http://38.cie-eg.com:80/live/pvr2001/26875326875/59960.ts
+#EXTINF:0 tvg-name="TV Club UM Kalthom" group-title="TV Club" tvg-logo="http://87.cie-eg.com:80/images/0b434cb39277e1f5832891a9a9d91143.png",TV Club UM Kalthom
+http://38.cie-eg.com:80/live/pvr2001/26875326875/59961.ts
+#EXTINF:0 tvg-name="TV Club Tom &amp; Jerry" group-title="TV Club" tvg-logo="",TV Club Tom &amp; Jerry
+http://38.cie-eg.com:80/live/pvr2001/26875326875/59963.ts
+#EXTINF:0 tvg-name="Netflix Arabic 1" group-title="TV Club" tvg-logo="",Netflix Arabic 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73614.ts
+#EXTINF:0 tvg-name="Netflix Arabic 2" group-title="TV Club" tvg-logo="",Netflix Arabic 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73615.ts
+#EXTINF:0 tvg-name="Netflix Action 1" group-title="TV Club" tvg-logo="",Netflix Action 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73617.ts
+#EXTINF:0 tvg-name="Netflix Action 2" group-title="TV Club" tvg-logo="",Netflix Action 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73618.ts
+#EXTINF:0 tvg-name="Netflix Action 3" group-title="TV Club" tvg-logo="",Netflix Action 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/59958.ts
+#EXTINF:0 tvg-name="Netflix Action 4" group-title="TV Club" tvg-logo="",Netflix Action 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/59957.ts
+#EXTINF:0 tvg-name="Netflix Horror" group-title="TV Club" tvg-logo="",Netflix Horror
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73619.ts
+#EXTINF:0 tvg-name="Netflix Bollywood" group-title="TV Club" tvg-logo="",Netflix Bollywood
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73620.ts
+#EXTINF:0 tvg-name="Film Box Cinema" group-title="TV Club" tvg-logo="",Film Box Cinema
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72825.ts
+#EXTINF:0 tvg-name="Film Box Aflam" group-title="TV Club" tvg-logo="",Film Box Aflam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72824.ts
+#EXTINF:0 tvg-name="Film Box Zaman" group-title="TV Club" tvg-logo="",Film Box Zaman
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72826.ts
+#EXTINF:0 tvg-name="Film Box Action" group-title="TV Club" tvg-logo="",Film Box Action
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72827.ts
+#EXTINF:0 tvg-name="Film Box Horror" group-title="TV Club" tvg-logo="",Film Box Horror
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72828.ts
+#EXTINF:0 tvg-name="Film Box Marshat" group-title="TV Club" tvg-logo="",Film Box Marshat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72829.ts
+#EXTINF:0 tvg-name="Film Box Muzyka" group-title="TV Club" tvg-logo="",Film Box Muzyka
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72830.ts
+#EXTINF:0 tvg-name="Kanz Aflam" group-title="TV Club" tvg-logo="",Kanz Aflam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72831.ts
+#EXTINF:0 tvg-name="Kanz Cinema" group-title="TV Club" tvg-logo="",Kanz Cinema
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72832.ts
+#EXTINF:0 tvg-name="Kanz Classic" group-title="TV Club" tvg-logo="",Kanz Classic
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72833.ts
+#EXTINF:0 tvg-name="Kanz Junior" group-title="TV Club" tvg-logo="",Kanz Junior
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73616.ts
+#EXTINF:0 tvg-name="Shahid Top Chef" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Top Chef
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108796.ts
+#EXTINF:0 tvg-name="Shahid Bollywood" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Bollywood
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108797.ts
+#EXTINF:0 tvg-name="Shahid Aflam 1" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Aflam 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69106.ts
+#EXTINF:0 tvg-name="Shahid Aflam 2" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Aflam 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69107.ts
+#EXTINF:0 tvg-name="Shahid Aflam 3" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Aflam 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69114.ts
+#EXTINF:0 tvg-name="Shahid Cinema" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Cinema
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69108.ts
+#EXTINF:0 tvg-name="Shahid Action" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Action
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69110.ts
+#EXTINF:0 tvg-name="Shahid Horror" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Horror
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69112.ts
+#EXTINF:0 tvg-name="Shahid Hassino" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Hassino
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69111.ts
+#EXTINF:0 tvg-name="Shahid Cartoon" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/005e19d0070addfb9cd36ed56d329a01.png",Shahid Cartoon
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69109.ts
+#EXTINF:0 tvg-name="Showtime 1" group-title="TV Club" tvg-logo="",Showtime 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/60105.ts
+#EXTINF:0 tvg-name="Showtime 2" group-title="TV Club" tvg-logo="",Showtime 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/60107.ts
+#EXTINF:0 tvg-name="Showtime 3" group-title="TV Club" tvg-logo="",Showtime 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108799.ts
+#EXTINF:0 tvg-name="Showtime 4" group-title="TV Club" tvg-logo="",Showtime 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108800.ts
+#EXTINF:0 tvg-name="Showtime 5" group-title="TV Club" tvg-logo="",Showtime 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108807.ts
+#EXTINF:0 tvg-name="Box Aflam 1" group-title="TV Club" tvg-logo="",Box Aflam 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73608.ts
+#EXTINF:0 tvg-name="Box Aflam 2" group-title="TV Club" tvg-logo="",Box Aflam 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73609.ts
+#EXTINF:0 tvg-name="Box Action 1" group-title="TV Club" tvg-logo="",Box Action 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73610.ts
+#EXTINF:0 tvg-name="Box Action 2" group-title="TV Club" tvg-logo="",Box Action 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73611.ts
+#EXTINF:0 tvg-name="Box Classic" group-title="TV Club" tvg-logo="",Box Classic
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73612.ts
+#EXTINF:0 tvg-name="Box Horror" group-title="TV Club" tvg-logo="",Box Horror
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73613.ts
+#EXTINF:0 tvg-name="Ostora 1" group-title="TV Club" tvg-logo="",Ostora 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73598.ts
+#EXTINF:0 tvg-name="Ostora 2" group-title="TV Club" tvg-logo="",Ostora 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73599.ts
+#EXTINF:0 tvg-name="Ostora 3" group-title="TV Club" tvg-logo="",Ostora 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73600.ts
+#EXTINF:0 tvg-name="Ostora 4" group-title="TV Club" tvg-logo="",Ostora 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73601.ts
+#EXTINF:0 tvg-name="Ostora 5" group-title="TV Club" tvg-logo="",Ostora 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73602.ts
+#EXTINF:0 tvg-name="Ostora 6" group-title="TV Club" tvg-logo="",Ostora 6
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73603.ts
+#EXTINF:0 tvg-name="Ostora 7" group-title="TV Club" tvg-logo="",Ostora 7
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73604.ts
+#EXTINF:0 tvg-name="Ostora 8" group-title="TV Club" tvg-logo="",Ostora 8
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73605.ts
+#EXTINF:0 tvg-name="Ostora 9" group-title="TV Club" tvg-logo="",Ostora 9
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73606.ts
+#EXTINF:0 tvg-name="Ostora 10" group-title="TV Club" tvg-logo="",Ostora 10
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73607.ts
+#EXTINF:0 tvg-name="AXA Aflam 1" group-title="TV Club" tvg-logo="",AXA Aflam 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73591.ts
+#EXTINF:0 tvg-name="AXA Aflam 2" group-title="TV Club" tvg-logo="",AXA Aflam 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73592.ts
+#EXTINF:0 tvg-name="AXA Zaman" group-title="TV Club" tvg-logo="",AXA Zaman
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73597.ts
+#EXTINF:0 tvg-name="AXA Action 1" group-title="TV Club" tvg-logo="",AXA Action 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73593.ts
+#EXTINF:0 tvg-name="AXA Action 2" group-title="TV Club" tvg-logo="",AXA Action 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73594.ts
+#EXTINF:0 tvg-name="AXA Horror" group-title="TV Club" tvg-logo="",AXA Horror
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73595.ts
+#EXTINF:0 tvg-name="AXA Kids" group-title="TV Club" tvg-logo="",AXA Kids
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73596.ts
+#EXTINF:0 tvg-name="Nour Al Sharif" group-title="TV Club" tvg-logo="",Nour Al Sharif
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73625.ts
+#EXTINF:0 tvg-name="Ahmed Ezz" group-title="TV Club" tvg-logo="http://87.cie-eg.com:80/images/974863165cb3b030d01fd4d1090ac4e8.png",Ahmed Ezz
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73624.ts
+#EXTINF:0 tvg-name="Ahmed Zaki" group-title="TV Club" tvg-logo="http://87.cie-eg.com:80/images/ab78539b493bdccd45c4ea4cf5c3c417.png",Ahmed Zaki
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73623.ts
+#EXTINF:0 tvg-name="Adel Emam" group-title="TV Club" tvg-logo="http://87.cie-eg.com:80/images/3e3712a1ec7fd70ce9696754bb7e8f40.png",Adel Emam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73622.ts
+#EXTINF:0 tvg-name="Kids Zone 1" group-title="TV Club" tvg-logo="",Kids Zone 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72823.ts
+#EXTINF:0 tvg-name="Kids Zone 2" group-title="TV Club" tvg-logo="",Kids Zone 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75285.ts
+#EXTINF:0 tvg-name="Kids Zone 3" group-title="TV Club" tvg-logo="",Kids Zone 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/83620.ts
+#EXTINF:0 tvg-name="Kids Zone 4" group-title="TV Club" tvg-logo="",Kids Zone 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/83621.ts
+#EXTINF:0 tvg-name="Kids Zone 5" group-title="TV Club" tvg-logo="",Kids Zone 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/83622.ts
+#EXTINF:0 tvg-name="Kids Zone 6" group-title="TV Club" tvg-logo="",Kids Zone 6
+http://38.cie-eg.com:80/live/pvr2001/26875326875/83623.ts
+#EXTINF:0 tvg-name="AL Deva" group-title="TV Club Series" tvg-logo="",AL Deva
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74599.ts
+#EXTINF:0 tvg-name="Al Eamid" group-title="TV Club Series" tvg-logo="",Al Eamid
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74636.ts
+#EXTINF:0 tvg-name="Eahid Al Dam" group-title="TV Club Series" tvg-logo="",Eahid Al Dam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74637.ts
+#EXTINF:0 tvg-name="La Hokm Alih" group-title="TV Club Series" tvg-logo="",La Hokm Alih
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74635.ts
+#EXTINF:0 tvg-name="Dayiea Dayiea Season 1 Part 1" group-title="TV Club Series" tvg-logo="",Dayiea Dayiea Season 1 Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75107.ts
+#EXTINF:0 tvg-name="Dayiea Dayiea Season 1 Part 2" group-title="TV Club Series" tvg-logo="",Dayiea Dayiea Season 1 Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75108.ts
+#EXTINF:0 tvg-name="Dayiea Dayiea Season 2 Part 1" group-title="TV Club Series" tvg-logo="",Dayiea Dayiea Season 2 Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75109.ts
+#EXTINF:0 tvg-name="Dayiea Dayiea Season 2 Part 2" group-title="TV Club Series" tvg-logo="",Dayiea Dayiea Season 2 Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75110.ts
+#EXTINF:0 tvg-name="Bab Al Hara Season 1 Part 1" group-title="TV Club Series" tvg-logo="",Bab Al Hara Season 1 Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75175.ts
+#EXTINF:0 tvg-name="Bab Al Hara Season 1 Part 2" group-title="TV Club Series" tvg-logo="",Bab Al Hara Season 1 Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75176.ts
+#EXTINF:0 tvg-name="Bab Al Hara Season 1 Part 3" group-title="TV Club Series" tvg-logo="",Bab Al Hara Season 1 Part 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75177.ts
+#EXTINF:0 tvg-name="Ahl Al Gharam Part 1" group-title="TV Club Series" tvg-logo="",Ahl Al Gharam Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75193.ts
+#EXTINF:0 tvg-name="Ahl Al Gharam Part 2" group-title="TV Club Series" tvg-logo="",Ahl Al Gharam Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75194.ts
+#EXTINF:0 tvg-name="Ahl Al Gharam Part 3" group-title="TV Club Series" tvg-logo="",Ahl Al Gharam Part 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75195.ts
+#EXTINF:0 tvg-name="Ahl Al Gharam Part 4" group-title="TV Club Series" tvg-logo="",Ahl Al Gharam Part 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75196.ts
+#EXTINF:0 tvg-name="Ahl Al Gharam Part 5" group-title="TV Club Series" tvg-logo="",Ahl Al Gharam Part 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75197.ts
+#EXTINF:0 tvg-name="Ahl Al Gharam Part 6" group-title="TV Club Series" tvg-logo="",Ahl Al Gharam Part 6
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75198.ts
+#EXTINF:0 tvg-name="Baqeat Daw 12 Part 1" group-title="TV Club Series" tvg-logo="",Baqeat Daw 12 Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75178.ts
+#EXTINF:0 tvg-name="Baqeat Daw 12 Part 2" group-title="TV Club Series" tvg-logo="",Baqeat Daw 12 Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75179.ts
+#EXTINF:0 tvg-name="Yawmiat Part 1" group-title="TV Club Series" tvg-logo="",Yawmiat Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75191.ts
+#EXTINF:0 tvg-name="Yawmiat Part 2" group-title="TV Club Series" tvg-logo="",Yawmiat Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75192.ts
+#EXTINF:0 tvg-name="The Voice Part 1" group-title="TV Club Series" tvg-logo="",The Voice Part 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75180.ts
+#EXTINF:0 tvg-name="The Voice Part 2" group-title="TV Club Series" tvg-logo="",The Voice Part 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75181.ts
+#EXTINF:0 tvg-name="The Voice Part 3" group-title="TV Club Series" tvg-logo="",The Voice Part 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75182.ts
+#EXTINF:0 tvg-name="Qasis Al Ayat Fi Al Quran" group-title="TV Club Series" tvg-logo="",Qasis Al Ayat Fi Al Quran
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75199.ts
+#EXTINF:0 tvg-name="Masha W Al Dubi" group-title="TV Club Series" tvg-logo="",Masha W Al Dubi
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75200.ts
+#EXTINF:0 tvg-name="MBC 1" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/af9172f0955d9b5c5fac1af2044060fc.png",MBC 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/118.ts
+#EXTINF:0 tvg-name="MBC 1 HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/af9172f0955d9b5c5fac1af2044060fc.png",MBC 1 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/176.ts
+#EXTINF:0 tvg-name="MBC 1 FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/af9172f0955d9b5c5fac1af2044060fc.png",MBC 1 FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73436.ts
+#EXTINF:0 tvg-name="MBC Iraq" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/e6de4cced9b0ae02804270d5f19dde6d.png",MBC Iraq
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16057.ts
+#EXTINF:0 tvg-name="MBC Iraq FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/e6de4cced9b0ae02804270d5f19dde6d.png",MBC Iraq FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73462.ts
+#EXTINF:0 tvg-name="MBC 2" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/df3c6cbc8ba809efbc5ae6b30fc78f82.png",MBC 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/117.ts
+#EXTINF:0 tvg-name="MBC 2 HD" group-title="MBC Rotana ART" tvg-logo="https://xpic.webox-eg.com/ar/mbc-art-rotana/mbc2.png",MBC 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10110.ts
+#EXTINF:0 tvg-name="MBC 2 FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/df3c6cbc8ba809efbc5ae6b30fc78f82.png",MBC 2 FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73437.ts
+#EXTINF:0 tvg-name="MBC 3" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/404e0d68cfa67ba45b046fbfcf781ca1.png",MBC 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/116.ts
+#EXTINF:0 tvg-name="MBC 3 HD" group-title="MBC Rotana ART" tvg-logo="https://xpic.webox-eg.com/ar/mbc-art-rotana/mbc3.png",MBC 3 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10109.ts
+#EXTINF:0 tvg-name="MBC 3 FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/404e0d68cfa67ba45b046fbfcf781ca1.png",MBC 3 FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73438.ts
+#EXTINF:0 tvg-name="MBC 4" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/2addf7dc26df728fb43322a37a0f1e74.png",MBC 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108.ts
+#EXTINF:0 tvg-name="MBC 4 HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/2addf7dc26df728fb43322a37a0f1e74.png",MBC 4 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10108.ts
+#EXTINF:0 tvg-name="MBC 4 FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/2addf7dc26df728fb43322a37a0f1e74.png",MBC 4 FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73439.ts
+#EXTINF:0 tvg-name="MBC 5" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/af9172f0955d9b5c5fac1af2044060fc.png",MBC 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16008.ts
+#EXTINF:0 tvg-name="MBC 5 FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/af9172f0955d9b5c5fac1af2044060fc.png",MBC 5 FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73440.ts
+#EXTINF:0 tvg-name="MBC Masr" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/53fc5ee7936fb95d01c2d31ae838f015.png",MBC Masr
+http://38.cie-eg.com:80/live/pvr2001/26875326875/590.ts
+#EXTINF:0 tvg-name="MBC Masr HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/53fc5ee7936fb95d01c2d31ae838f015.png",MBC Masr HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72005.ts
+#EXTINF:0 tvg-name="MBC Masr FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/53fc5ee7936fb95d01c2d31ae838f015.png",MBC Masr FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73444.ts
+#EXTINF:0 tvg-name="MBC Masr 2" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/915e245856cca4b9d48ccb207169fa02.png",MBC Masr 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/591.ts
+#EXTINF:0 tvg-name="MBC Masr 2 HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/915e245856cca4b9d48ccb207169fa02.png",MBC Masr 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72006.ts
+#EXTINF:0 tvg-name="MBC Masr 2 FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/915e245856cca4b9d48ccb207169fa02.png",MBC Masr 2 FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73445.ts
+#EXTINF:0 tvg-name="MBC Masr Drama" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/6b7ab74bcaa52dc25b0585e507f82cfa.png",MBC Masr Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108755.ts
+#EXTINF:0 tvg-name="MBC Drama" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/6687975394bae10445c672447a2b5e94.png",MBC Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/94.ts
+#EXTINF:0 tvg-name="MBC Drama HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/6687975394bae10445c672447a2b5e94.png",MBC Drama HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10106.ts
+#EXTINF:0 tvg-name="MBC Drama FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/6687975394bae10445c672447a2b5e94.png",MBC Drama FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73446.ts
+#EXTINF:0 tvg-name="MBC Action" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/6fb0ea0500a4b6b665cda8f1a96c0807.png",MBC Action
+http://38.cie-eg.com:80/live/pvr2001/26875326875/92.ts
+#EXTINF:0 tvg-name="MBC Action HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/6fb0ea0500a4b6b665cda8f1a96c0807.png",MBC Action HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10107.ts
+#EXTINF:0 tvg-name="MBC Action FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/6fb0ea0500a4b6b665cda8f1a96c0807.png",MBC Action FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73443.ts
+#EXTINF:0 tvg-name="MBC Max" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/0b3e3ddd8c4d9fcb8b993ddf4c8bd5b2.png",MBC Max
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95.ts
+#EXTINF:0 tvg-name="MBC Max HD" group-title="MBC Rotana ART" tvg-logo="https://xpic.webox-eg.com/ar/mbc-art-rotana/mbc.max.png",MBC Max HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10105.ts
+#EXTINF:0 tvg-name="MBC Max FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/0b3e3ddd8c4d9fcb8b993ddf4c8bd5b2.png",MBC Max FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73442.ts
+#EXTINF:0 tvg-name="MBC Bollywood" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/c4f8f53a13ff4220822bd961618568a9.png",MBC Bollywood
+http://38.cie-eg.com:80/live/pvr2001/26875326875/93.ts
+#EXTINF:0 tvg-name="MBC Bollywood HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/c4f8f53a13ff4220822bd961618568a9.png",MBC Bollywood HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10103.ts
+#EXTINF:0 tvg-name="MBC Bollywood FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/c4f8f53a13ff4220822bd961618568a9.png",MBC Bollywood FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73441.ts
+#EXTINF:0 tvg-name="MBC+ Drama" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/7995ae610e5e6c4af85b31d7c9ef8a14.png",MBC+ Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/12512.ts
+#EXTINF:0 tvg-name="MBC+ Drama FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/7995ae610e5e6c4af85b31d7c9ef8a14.png",MBC+ Drama FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73447.ts
+#EXTINF:0 tvg-name="MBC Variety HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/74eb1796ef584d0fbb455f241d491dcb.png",MBC Variety HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10104.ts
+#EXTINF:0 tvg-name="MBC Variety FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/74eb1796ef584d0fbb455f241d491dcb.png",MBC Variety FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3127.ts
+#EXTINF:0 tvg-name="Rotana+ HD" group-title="MBC Rotana ART" tvg-logo="",Rotana+ HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/67535.ts
+#EXTINF:0 tvg-name="Rotana+ FHD" group-title="MBC Rotana ART" tvg-logo="",Rotana+ FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73448.ts
+#EXTINF:0 tvg-name="Rotana Aflam+ HD" group-title="MBC Rotana ART" tvg-logo="",Rotana Aflam+ HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/67536.ts
+#EXTINF:0 tvg-name="Rotana Drama" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/f7bb23dbda983e8da577d038081c1d8f.png",Rotana Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/125.ts
+#EXTINF:0 tvg-name="Rotana Drama FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/f7bb23dbda983e8da577d038081c1d8f.png",Rotana Drama FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73451.ts
+#EXTINF:0 tvg-name="Rotana Cinema KSA" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/e671e60c6035c4301094371841d0fc3c.png",Rotana Cinema KSA
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72.ts
+#EXTINF:0 tvg-name="Rotana Cinema KSA FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/e671e60c6035c4301094371841d0fc3c.png",Rotana Cinema KSA FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73449.ts
+#EXTINF:0 tvg-name="Rotana Cinema EGY" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/e671e60c6035c4301094371841d0fc3c.png",Rotana Cinema EGY
+http://38.cie-eg.com:80/live/pvr2001/26875326875/20362.ts
+#EXTINF:0 tvg-name="Rotana Cinema EGY FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/e671e60c6035c4301094371841d0fc3c.png",Rotana Cinema EGY FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73461.ts
+#EXTINF:0 tvg-name="Rotana Cinema +US" group-title="MBC Rotana ART" tvg-logo="",Rotana Cinema +US
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3186.ts
+#EXTINF:0 tvg-name="Rotana Cinema +FR" group-title="MBC Rotana ART" tvg-logo="",Rotana Cinema +FR
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10488.ts
+#EXTINF:0 tvg-name="Rotana Classic" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/103d5da326ce5413dcc73bd6663dc992.png",Rotana Classic
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73.ts
+#EXTINF:0 tvg-name="Rotana Classic FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/103d5da326ce5413dcc73bd6663dc992.png",Rotana Classic FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73450.ts
+#EXTINF:0 tvg-name="Rotana Comedy" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/da6141d85242bb55841f635653dff4d3.png",Rotana Comedy
+http://38.cie-eg.com:80/live/pvr2001/26875326875/4075.ts
+#EXTINF:0 tvg-name="Rotana Comedy FHD" group-title="TV Club" tvg-logo="http://87.cie-eg.com/images/da6141d85242bb55841f635653dff4d3.png",Rotana Comedy FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74670.ts
+#EXTINF:0 tvg-name="Rotana Music" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/1d4645d6f660f805a5ac87f581fffb1c.png",Rotana Music
+http://38.cie-eg.com:80/live/pvr2001/26875326875/485.ts
+#EXTINF:0 tvg-name="Rotana Music FHD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/1d4645d6f660f805a5ac87f581fffb1c.png",Rotana Music FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73452.ts
+#EXTINF:0 tvg-name="Rotana Clip" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/5fa468d8fe0e3950543237d018573f1d.png",Rotana Clip
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74.ts
+#EXTINF:0 tvg-name="Rotana Khalijiah" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/182a51f320e56d55a7d88e2a936bd58d.png",Rotana Khalijiah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/97.ts
+#EXTINF:0 tvg-name="ART" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/5ef698cd9fe650923ea331c15af3b160.png",ART
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10730.ts
+#EXTINF:0 tvg-name="ART Moives" group-title="MBC Rotana ART" tvg-logo="",ART Moives
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72102.ts
+#EXTINF:0 tvg-name="Aflam 1" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/bec74b7ceb95a24b08aa3355bb4b179e.png",Aflam 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/111.ts
+#EXTINF:0 tvg-name="Aflam 2" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/240f05653e025719ab6c26a9cba66503.png",Aflam 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/110.ts
+#EXTINF:0 tvg-name="Hekayat" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/dea804679a25113e4293763c9bb25dbc.png",Hekayat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/112.ts
+#EXTINF:0 tvg-name="Hekayat 2" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/2480f054a2ffc1d2aae2392d1de6bc8e.png",Hekayat 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/113.ts
+#EXTINF:0 tvg-name="Cinema" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/f3215643d821d2f72e4f88394b74b3ac.png",Cinema
+http://38.cie-eg.com:80/live/pvr2001/26875326875/109.ts
+#EXTINF:0 tvg-name="Zee Aflam" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/3d1e0d03c6060017e81e5f92e2b95b8b.png",Zee Aflam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/223.ts
+#EXTINF:0 tvg-name="Zee Alwan" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/f00001a1338355ff4df4f1bbe4396670.png",Zee Alwan
+http://38.cie-eg.com:80/live/pvr2001/26875326875/224.ts
+#EXTINF:0 tvg-name="B4U Plus" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com/images/1ec9d275d5d71ce9759714d8b0a9b21a.png",B4U Plus
+http://38.cie-eg.com:80/live/pvr2001/26875326875/599.ts
+#EXTINF:0 tvg-name="Al Qahera News HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/f47c72fff0bdc75e7bd68e7d97379bcb.png",Al Qahera News HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/107760.ts
+#EXTINF:0 tvg-name="Al Masriya" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/319650d12d450d6f6e6345f1748239ed.png",Al Masriya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/91.ts
+#EXTINF:0 tvg-name="Egyptian TV HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/1acec41a1cd58be79f512b70e32af46b.png",Egyptian TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72101.ts
+#EXTINF:0 tvg-name="Al Oula Masria" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/319650d12d450d6f6e6345f1748239ed.png",Al Oula Masria
+http://38.cie-eg.com:80/live/pvr2001/26875326875/1904.ts
+#EXTINF:0 tvg-name="Al Thania" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/79eb5e8a7194244824a21eaf9e0d3379.png",Al Thania
+http://38.cie-eg.com:80/live/pvr2001/26875326875/499.ts
+#EXTINF:0 tvg-name="AL Kahera" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/2300d8d37a488cc38ca877b253a78072.png",AL Kahera
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3170.ts
+#EXTINF:0 tvg-name="AL Kanal" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/47ed382a97c43f1aedd910d5c18b966d.png",AL Kanal
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10557.ts
+#EXTINF:0 tvg-name="AL Askandria" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/1537ef9a2c6c15e9d961585d93f7bd54.png",AL Askandria
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10644.ts
+#EXTINF:0 tvg-name="AL Dalta" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/a55b2b91ba056e5c1cb8b1082af5c038.png",AL Dalta
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3154.ts
+#EXTINF:0 tvg-name="AL Sa3eed" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/770e12da27174512dd27163035dd8e5b.png",AL Sa3eed
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72097.ts
+#EXTINF:0 tvg-name="Teba" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/3950224d713f97970874da915add46b8.png",Teba
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72098.ts
+#EXTINF:0 tvg-name="E ON HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/9da4f8e94a36dca2e08fd246d6c8f540.png",E ON HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/487.ts
+#EXTINF:0 tvg-name="ON Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/e34b509879882411a727774f0d88e73b.png",ON Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10586.ts
+#EXTINF:0 tvg-name="DMC HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/405fe4391be6c286341a2c4e1ac3429e.png",DMC HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10578.ts
+#EXTINF:0 tvg-name="DMC Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/f21a73373c677eb547d1f70862340b77.png",DMC Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10571.ts
+#EXTINF:0 tvg-name="CBC" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/ccb241b4014cfb8a2ba0da0a943ac9ff.png",CBC
+http://38.cie-eg.com:80/live/pvr2001/26875326875/11.ts
+#EXTINF:0 tvg-name="CBC Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/f21a73373c677eb547d1f70862340b77.png",CBC Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10.ts
+#EXTINF:0 tvg-name="CBC Sofra" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/9bb07b13c7bdac70ef5acda6abc53cb9.png",CBC Sofra
+http://38.cie-eg.com:80/live/pvr2001/26875326875/8.ts
+#EXTINF:0 tvg-name="Extra News HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/ea9f91b2cda019730f2891bd12a7a4d6.png",Extra News HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/7.ts
+#EXTINF:0 tvg-name="Al Hayat HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/83e290e4101040f7505e8cda99d37d15.png",Al Hayat HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/210.ts
+#EXTINF:0 tvg-name="Al Hayat Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/4c84ec755aae487e42198850e80a70b6.png",Al Hayat Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10691.ts
+#EXTINF:0 tvg-name="Al Nahar" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/68927ffd86e3a7ef0d69d346c20ae655.png",Al Nahar
+http://38.cie-eg.com:80/live/pvr2001/26875326875/212.ts
+#EXTINF:0 tvg-name="Al Nahar HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/68927ffd86e3a7ef0d69d346c20ae655.png",Al Nahar HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106066.ts
+#EXTINF:0 tvg-name="Al Nahar FHD" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/68927ffd86e3a7ef0d69d346c20ae655.png",Al Nahar FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106065.ts
+#EXTINF:0 tvg-name="Al Nahar Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/cd672af2314970abf37b948f5b3af622.png",Al Nahar Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/22.ts
+#EXTINF:0 tvg-name="Al Nahar Drama HD" group-title="Egypt" tvg-logo="http://87.cie-eg.com/images/cd672af2314970abf37b948f5b3af622.png",Al Nahar Drama HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106070.ts
+#EXTINF:0 tvg-name="Al Nahar Drama FHD" group-title="Egypt" tvg-logo="http://87.cie-eg.com/images/cd672af2314970abf37b948f5b3af622.png",Al Nahar Drama FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106071.ts
+#EXTINF:0 tvg-name="Al kahera Wa Lnas" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/e0b4089dc6e8a9a5d4e1ccb96865fe9f.png",Al kahera Wa Lnas
+http://38.cie-eg.com:80/live/pvr2001/26875326875/585.ts
+#EXTINF:0 tvg-name="Al kahera Wa Lnas 2" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/dd649363005e8b57ae8c53fadb127808.png",Al kahera Wa Lnas 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/230.ts
+#EXTINF:0 tvg-name="Sada El Balad" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/ca015f5416c0952660d898369e877cfc.png",Sada El Balad
+http://38.cie-eg.com:80/live/pvr2001/26875326875/115.ts
+#EXTINF:0 tvg-name="Sada El Balad 2" group-title="Egypt" tvg-logo="http://38.cie-eg.com:80/images/22721ebe3120b5226ef811b0baf84335.png",Sada El Balad 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3176.ts
+#EXTINF:0 tvg-name="Sada El Balad Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/7517c117e0ab14314c00ac5c6a80ad2f.png",Sada El Balad Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/807.ts
+#EXTINF:0 tvg-name="Mehwer" group-title="Egypt" tvg-logo="http://38.cie-eg.com:80/images/a2d8f60eb956d4c02d7899e42a394ab3.png",Mehwer
+http://38.cie-eg.com:80/live/pvr2001/26875326875/227.ts
+#EXTINF:0 tvg-name="Ten" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/b1b9a972ccd8c962a473909b97007eb4.png",Ten
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3010.ts
+#EXTINF:0 tvg-name="Panorama Film" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/7ec34860855a7736ff1e223141624ee6.png",Panorama Film
+http://38.cie-eg.com:80/live/pvr2001/26875326875/498.ts
+#EXTINF:0 tvg-name="Panorama Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/732fdc807cd500b75d9151bbb30e30ab.png",Panorama Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/613.ts
+#EXTINF:0 tvg-name="Panorama Drama 2" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/170210becaa9fbeb58c4ee16f6945d55.png",Panorama Drama 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/240.ts
+#EXTINF:0 tvg-name="Panorama Food" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/612b5c1aa489538fb1ea8d832fb5570c.png",Panorama Food
+http://38.cie-eg.com:80/live/pvr2001/26875326875/492.ts
+#EXTINF:0 tvg-name="Nile Cinema" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/08aa9d1d205b08b6f05daa8cce9bdc55.png",Nile Cinema
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15.ts
+#EXTINF:0 tvg-name="Nile Comedy" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/2a33cb51a192600d821f945506d1392c.png",Nile Comedy
+http://38.cie-eg.com:80/live/pvr2001/26875326875/13.ts
+#EXTINF:0 tvg-name="Nile Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/5c66b8da150cd8f5c91c6dd7aeddc30d.png",Nile Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/14.ts
+#EXTINF:0 tvg-name="Nile Family" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/73de7ef7d6e0f4d47134dd30913a75a3.png",Nile Family
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16.ts
+#EXTINF:0 tvg-name="Nile Culture" group-title="Egypt" tvg-logo="http://87.cie-eg.com/images/0cd94234531c0bb29355df16096d2a67.png",Nile Culture
+http://38.cie-eg.com:80/live/pvr2001/26875326875/586.ts
+#EXTINF:0 tvg-name="Nile Life" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/d6ec17b5f242f9dd08ce2493410db74e.png",Nile Life
+http://38.cie-eg.com:80/live/pvr2001/26875326875/19.ts
+#EXTINF:0 tvg-name="Mix" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/4695852e2a5b8d51cbdc4e90e4ad99bc.png",Mix
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74062.ts
+#EXTINF:0 tvg-name="Mix Bel Araby" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/d43596e2cbebe0045f46b90b8c3e245b.png",Mix Bel Araby
+http://38.cie-eg.com:80/live/pvr2001/26875326875/83440.ts
+#EXTINF:0 tvg-name="Mix One" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/0914ad4ada1cdfc27101a35309b8efb1.png",Mix One
+http://38.cie-eg.com:80/live/pvr2001/26875326875/89044.ts
+#EXTINF:0 tvg-name="Al Shams" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/1f8c9e126d171c7e1703a289fb3ae5b1.png",Al Shams
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72099.ts
+#EXTINF:0 tvg-name="Cima" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/aaadc2a30213f050883b0f1c49a0b001.png",Cima
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3177.ts
+#EXTINF:0 tvg-name="Maspero Zaman" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/fd46055782b3cdf9fc5841af0139cf64.png",Maspero Zaman
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16092.ts
+#EXTINF:0 tvg-name="Etc" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/6876fbda6c95799253c2c6e5c52b2370.png",Etc
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106067.ts
+#EXTINF:0 tvg-name="Drama Alyoom" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/2510ed7de023af98e577fbcfbd8b5563.png",Drama Alyoom
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106093.ts
+#EXTINF:0 tvg-name="Melody Drama" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/60dd3b35fc48d3ce095ccc848da5e82a.png",Melody Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106068.ts
+#EXTINF:0 tvg-name="Melody Aflam" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/dd79752b3ed41977791018ad06a99325.png",Melody Aflam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106069.ts
+#EXTINF:0 tvg-name=" Alsa3yda" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/03c29134e9c8d41069a9c2b20882f95f.png", Alsa3yda
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106106.ts
+#EXTINF:0 tvg-name="Educ 1" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/7ca47d34ccbd14aba082eee6255f5368.png",Educ 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10550.ts
+#EXTINF:0 tvg-name="Madeastna" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/d325f390558a421df2badea92f0b519c.png",Madeastna
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73843.ts
+#EXTINF:0 tvg-name="Madeastna 2" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/f736cac01e6225cc20ab12049920b5b9.png",Madeastna 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106095.ts
+#EXTINF:0 tvg-name="Madeastna 3" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/fc7d8de5822bc2a5efd24c678b629e58.png",Madeastna 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106096.ts
+#EXTINF:0 tvg-name="Al jadeed HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/7e288a835ca4f99a61eea25cb3218cdd.png",Al jadeed HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/248.ts
+#EXTINF:0 tvg-name="Al jadeed 4k" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/7e288a835ca4f99a61eea25cb3218cdd.png",Al jadeed 4k
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73468.ts
+#EXTINF:0 tvg-name="Al jadeed" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/7e288a835ca4f99a61eea25cb3218cdd.png",Al jadeed
+http://38.cie-eg.com:80/live/pvr2001/26875326875/60410.ts
+#EXTINF:0 tvg-name="MTV Lebanon HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/88eaac40b27c1b47df9a3f7b7d71e3e3.png",MTV Lebanon HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/121.ts
+#EXTINF:0 tvg-name="MTV Lebanon 4k" group-title="Lebanon" tvg-logo="https://xpic.webox-eg.com/ar/Lebanon/mtv.png",MTV Lebanon 4k
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73472.ts
+#EXTINF:0 tvg-name="MTV Lebanon" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/88eaac40b27c1b47df9a3f7b7d71e3e3.png",MTV Lebanon
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70331.ts
+#EXTINF:0 tvg-name="LBC HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/a09ed67e353a71e57ffa05637dc55a34.png",LBC HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/122.ts
+#EXTINF:0 tvg-name="LBC 4k" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/a09ed67e353a71e57ffa05637dc55a34.png",LBC 4k
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73474.ts
+#EXTINF:0 tvg-name="LBC" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/a09ed67e353a71e57ffa05637dc55a34.png",LBC
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70332.ts
+#EXTINF:0 tvg-name="LBC 2" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/be0bda3e8be81e3f338e72e8cf9c8f16.png",LBC 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70335.ts
+#EXTINF:0 tvg-name="LBCI  HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/8f83c973a5826b8740cf6b33bd7706b0.png",LBCI  HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/608.ts
+#EXTINF:0 tvg-name="LBCI 4k" group-title="Lebanon" tvg-logo="https://xpic.webox-eg.com/ar/Lebanon/ldc.png",LBCI 4k
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73453.ts
+#EXTINF:0 tvg-name="LBC I" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/8f83c973a5826b8740cf6b33bd7706b0.png",LBC I
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70333.ts
+#EXTINF:0 tvg-name="OTV HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/ad670749d4e4a54fd0d03d475272b07f.png",OTV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3.ts
+#EXTINF:0 tvg-name="OTV 4k" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/ad670749d4e4a54fd0d03d475272b07f.png",OTV 4k
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73470.ts
+#EXTINF:0 tvg-name="OTV" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/ad670749d4e4a54fd0d03d475272b07f.png",OTV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70334.ts
+#EXTINF:0 tvg-name="Lebanon TV HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/d5731ec6ca6364dbb3f154de1c5f8fff.PNG",Lebanon TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3147.ts
+#EXTINF:0 tvg-name="Lebanon TV" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/d5731ec6ca6364dbb3f154de1c5f8fff.PNG",Lebanon TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70336.ts
+#EXTINF:0 tvg-name="NBN HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/96eaaa269038b6193372feb3f434f2e0.png",NBN HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/496.ts
+#EXTINF:0 tvg-name="NBN 4k" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/96eaaa269038b6193372feb3f434f2e0.png",NBN 4k
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73471.ts
+#EXTINF:0 tvg-name="NBN" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/96eaaa269038b6193372feb3f434f2e0.png",NBN
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70337.ts
+#EXTINF:0 tvg-name="Al Manar HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/e8692ea1e0ceb010756edac08f2bf3ac.png",Al Manar HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/593.ts
+#EXTINF:0 tvg-name="Al Manar" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/e8692ea1e0ceb010756edac08f2bf3ac.png",Al Manar
+http://38.cie-eg.com:80/live/pvr2001/26875326875/31661.ts
+#EXTINF:0 tvg-name="Al Mayadeen" group-title="Lebanon" tvg-logo="http://38.cie-eg.com:80/images/402fa27a8847164ed39acd65fd920794.png",Al Mayadeen
+http://38.cie-eg.com:80/live/pvr2001/26875326875/939.ts
+#EXTINF:0 tvg-name="Al Alam" group-title="Lebanon" tvg-logo="http://87.cie-eg.com/images/9754f209b63fa304a9f9caa67dece80e.png",Al Alam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15996.ts
+#EXTINF:0 tvg-name="Etihad TV" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/aceff0572245d2ece429ef8a2f479e91.png",Etihad TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15983.ts
+#EXTINF:0 tvg-name="One TV HD" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/470e94c3598330639b73737108621589.png",One TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/12523.ts
+#EXTINF:0 tvg-name="One TV" group-title="Lebanon" tvg-logo="http://87.cie-eg.com:80/images/470e94c3598330639b73737108621589.png",One TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/70338.ts
+#EXTINF:0 tvg-name="Syria TV HD" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/d2d4ebe58950bfa7570f67af52ff23d6.png",Syria TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/201.ts
+#EXTINF:0 tvg-name="Syria TV 4K" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/d2d4ebe58950bfa7570f67af52ff23d6.png",Syria TV 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73469.ts
+#EXTINF:0 tvg-name="Syria TV 2 HD" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/1a30804f0ba63955ccefb2d6470b33f4.png",Syria TV 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106139.ts
+#EXTINF:0 tvg-name="Syria TV 2" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/1a30804f0ba63955ccefb2d6470b33f4.png",Syria TV 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16044.ts
+#EXTINF:0 tvg-name="Syria News" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/f5f0b222a59e64faebfa72af250e7342.png",Syria News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10489.ts
+#EXTINF:0 tvg-name="Al Alam Syria" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/670ad7293ab20659437408a7cda93902.png",Al Alam Syria
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3066.ts
+#EXTINF:0 tvg-name="Lana TV" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/f9e84299bc02ab42f18c68d58e7c590a.png",Lana TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/29295.ts
+#EXTINF:0 tvg-name="Halab Today" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/3de04cb0c57e6b3d04733c0567628f74.png",Halab Today
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16063.ts
+#EXTINF:0 tvg-name="Syria One" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/fcc957ab4473bb9e0841ca9f45f8fa90.png",Syria One
+http://38.cie-eg.com:80/live/pvr2001/26875326875/29294.ts
+#EXTINF:0 tvg-name="Suroyo" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/e9062b9689b345580de77fc0009fd7f8.png",Suroyo
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106203.ts
+#EXTINF:0 tvg-name="Suboro TV" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/c71dfa1afad45bfdc07b60b063cf0804.png",Suboro TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106204.ts
+#EXTINF:0 tvg-name="Suryoyo Sat" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/6c4c787b508589e242cd92777f62aeb8.png",Suryoyo Sat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106202.ts
+#EXTINF:0 tvg-name="Palestine TV" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/ded75c508f709911803b76cee0bca603.png",Palestine TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3132.ts
+#EXTINF:0 tvg-name="Palestine Live" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/f091b8159b1b6779b197d2684bb45c9c.png",Palestine Live
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3174.ts
+#EXTINF:0 tvg-name="Palestine Al Yawm" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/2f646a53daa3f5bfb7f631d818ac8709.png",Palestine Al Yawm
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3168.ts
+#EXTINF:0 tvg-name="Falastini" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/a6d1e2552d7d1e01f5288edeac19a015.png",Falastini
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10694.ts
+#EXTINF:0 tvg-name="An Najah NBC" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/a070530091e4e7cef524a41c2812e6bc.png",An Najah NBC
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3182.ts
+#EXTINF:0 tvg-name="Al Quds Today" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/a29052e145a5bd282e1ef421af5fcefe.png",Al Quds Today
+http://38.cie-eg.com:80/live/pvr2001/26875326875/36.ts
+#EXTINF:0 tvg-name="Rajeen HD" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/201016d6eb03044c7ccaaf40d882b31b.png",Rajeen HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16041.ts
+#EXTINF:0 tvg-name="Awdeh" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/4d2147d0964131e926e1cd0c14a21db1.png",Awdeh
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15098.ts
+#EXTINF:0 tvg-name="Musawa" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/9b9769fb7e2b9e34da171dbd70ce279d.png",Musawa
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81192.ts
+#EXTINF:0 tvg-name="Maan TV" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/7b518db4cc8b954c3ae5d7cdbc23b478.png",Maan TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81191.ts
+#EXTINF:0 tvg-name="Al Aqsa TV" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/a11f9efda867218abeb051b637523d39.png",Al Aqsa TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10620.ts
+#EXTINF:0 tvg-name="Nawader" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/970234eef59f6aa925e9f180be294bf8.png",Nawader
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10569.ts
+#EXTINF:0 tvg-name="Al Kofiya" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/0202a49d4c55c3dea3d3c9c8ad4ebf3d.png",Al Kofiya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16087.ts
+#EXTINF:0 tvg-name="Al Fajer TV 1" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/1641b7a71541bb1bd4e7e711d3836724.png",Al Fajer TV 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106056.ts
+#EXTINF:0 tvg-name="Al Fajer TV 2" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/1641b7a71541bb1bd4e7e711d3836724.png",Al Fajer TV 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106057.ts
+#EXTINF:0 tvg-name="Al Fajer TV 3" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/1641b7a71541bb1bd4e7e711d3836724.png",Al Fajer TV 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/84826.ts
+#EXTINF:0 tvg-name="Al Fajer TV 4" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/1641b7a71541bb1bd4e7e711d3836724.png",Al Fajer TV 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15946.ts
+#EXTINF:0 tvg-name="Al Fajer TV 5" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/1641b7a71541bb1bd4e7e711d3836724.png",Al Fajer TV 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81968.ts
+#EXTINF:0 tvg-name="Palestine Sport" group-title="Palestine" tvg-logo="http://87.cie-eg.com:80/images/1bb475cf4606129be2e06691271b5aad.png",Palestine Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/516.ts
+#EXTINF:0 tvg-name="Jordan" group-title="Jordan" tvg-logo="http://87.cie-eg.com:80/images/2484f817e6b85fd0b10cbfa0b5f98ef6.png",Jordan
+http://38.cie-eg.com:80/live/pvr2001/26875326875/763.ts
+#EXTINF:0 tvg-name="Jordan HD" group-title="Jordan" tvg-logo="http://87.cie-eg.com:80/images/2484f817e6b85fd0b10cbfa0b5f98ef6.png",Jordan HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10713.ts
+#EXTINF:0 tvg-name="Al Mamlka" group-title="Jordan" tvg-logo="http://87.cie-eg.com:80/images/2773d2afb6f097b177adf6cfd80aca39.png",Al Mamlka
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16015.ts
+#EXTINF:0 tvg-name="Amman" group-title="Jordan" tvg-logo="http://87.cie-eg.com:80/images/96d6f2e7e1f705ab5e59c84a6dc009b2.png",Amman
+http://38.cie-eg.com:80/live/pvr2001/26875326875/40.ts
+#EXTINF:0 tvg-name="Roya" group-title="Jordan" tvg-logo="http://87.cie-eg.com:80/images/59b514174bffe4ae402b3d63aad79fe0.png",Roya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/29574.ts
+#EXTINF:0 tvg-name="Jordan Sport" group-title="Jordan" tvg-logo="http://87.cie-eg.com:80/images/849902351a41563d86ef3a317f17e438.png",Jordan Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10677.ts
+#EXTINF:0 tvg-name="Yarmouk TV" group-title="Jordan" tvg-logo="",Yarmouk TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81185.ts
+#EXTINF:0 tvg-name="AL Emarat" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/865bb983727c4492d8cad906e8dcf2dd.png",AL Emarat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3187.ts
+#EXTINF:0 tvg-name="Dubai One HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/6bf0719810512112136ad878e72efae6.png",Dubai One HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/5.ts
+#EXTINF:0 tvg-name="Dubai TV HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/7bd01b55d1609546ddd2660b55debb0c.png",Dubai TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/4.ts
+#EXTINF:0 tvg-name="Sama Dubai HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/a91b9793eb66fa31fcd5f92b26cc8250.png",Sama Dubai HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/611.ts
+#EXTINF:0 tvg-name="Noor Dubai" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/11b6245f04a0be55bb8e07b18d5d0778.png",Noor Dubai
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69.ts
+#EXTINF:0 tvg-name="Dubai Zaman" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/6218ab3d9e7d86b170bc4e8ba46241d7.png",Dubai Zaman
+http://38.cie-eg.com:80/live/pvr2001/26875326875/54088.ts
+#EXTINF:0 tvg-name="Abu Dhabi" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/33126b6cc5b194b3b931a2a3107a9b71.png",Abu Dhabi
+http://38.cie-eg.com:80/live/pvr2001/26875326875/207.ts
+#EXTINF:0 tvg-name="Sharjah" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/ed295229ed8562e10c4dc0f1b523e930.png",Sharjah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/491.ts
+#EXTINF:0 tvg-name="Sharjah 2 TV HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/a4b0c169259862647949e8d28a95a9d8.png",Sharjah 2 TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/241.ts
+#EXTINF:0 tvg-name="Sharqiya From Kalba" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/3d2f70245975c1e208a24fd1e2d66893.png",Sharqiya From Kalba
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10543.ts
+#EXTINF:0 tvg-name="AL Dafra HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/e250ef034a5babab1251182336fed547.png",AL Dafra HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3139.ts
+#EXTINF:0 tvg-name="Fujairah TV HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/d7e2fd74f5c70cadd5386c71fb64120c.png",Fujairah TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/97745.ts
+#EXTINF:0 tvg-name="Baynounah TV HD" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/90e816772329b2a755302b53aacdf683.png",Baynounah TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106943.ts
+#EXTINF:0 tvg-name="Al Wousta TV" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/7518db236900e93e95186bc04d273cb8.png",Al Wousta TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/589.ts
+#EXTINF:0 tvg-name="Ajman TV" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/81ec84b90f3532618ac0fdd419fe4d43.png",Ajman TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10566.ts
+#EXTINF:0 tvg-name="AD National Geographic" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/e0c7e6d09522849df9c7a391e59c7363.png",AD National Geographic
+http://38.cie-eg.com:80/live/pvr2001/26875326875/497.ts
+#EXTINF:0 tvg-name="Saudi 1" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/93aaec2ce6d4455a8d4f73afe7a10def.png",Saudi 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/243.ts
+#EXTINF:0 tvg-name="Saudi Al Ekhbaria" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/bfd90837d8bf4e03503f479d7fb234fd.png",Saudi Al Ekhbaria
+http://38.cie-eg.com:80/live/pvr2001/26875326875/583.ts
+#EXTINF:0 tvg-name="Asharq News" group-title="Gulf" tvg-logo="http://38.cie-eg.com:80/images/c3b9deae6dafbca29a36cad185474b26.png",Asharq News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/65.ts
+#EXTINF:0 tvg-name="Asharq Documentary" group-title="Gulf" tvg-logo="http://38.cie-eg.com:80/images/ff17bd672db86f2bebb012fb1d7493a1.png",Asharq Documentary
+http://38.cie-eg.com:80/live/pvr2001/26875326875/77193.ts
+#EXTINF:0 tvg-name="SBC" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/d0d83661f758508fa3799e0f661767fb.png",SBC
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10551.ts
+#EXTINF:0 tvg-name="Thikrayat" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/4ddf9a6308a55096d7813c4ee0c4229c.png",Thikrayat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16054.ts
+#EXTINF:0 tvg-name="Bedaya" group-title="Gulf" tvg-logo="",Bedaya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15957.ts
+#EXTINF:0 tvg-name="AL Sahraa" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/9a27f3f696a1826b4a7bd8584b8fbe2b.png",AL Sahraa
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3184.ts
+#EXTINF:0 tvg-name="Al Thaqafeya" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/67a3a9b87d8ba3aee9b83b553d4ad8e2.png",Al Thaqafeya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16000.ts
+#EXTINF:0 tvg-name="Al Qanat" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/baf76754cd22a5ce1301b2cc31c0e093.png",Al Qanat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15992.ts
+#EXTINF:0 tvg-name="Kaifa" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/8170a5af12c863ead3fc6028dae67f2b.png",Kaifa
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15956.ts
+#EXTINF:0 tvg-name="AL Waqie TV HD" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/d767605617eea21fb434f6425e5a6487.png",AL Waqie TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81953.ts
+#EXTINF:0 tvg-name="iEN TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74087.ts
+#EXTINF:0 tvg-name="iEN Doros 01" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 01
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74106.ts
+#EXTINF:0 tvg-name="iEN Doros 02" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 02
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74105.ts
+#EXTINF:0 tvg-name="iEN Doros 04" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 04
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74103.ts
+#EXTINF:0 tvg-name="iEN Doros 05" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 05
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74102.ts
+#EXTINF:0 tvg-name="iEN Doros 06" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 06
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74101.ts
+#EXTINF:0 tvg-name="iEN Doros 07" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 07
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74100.ts
+#EXTINF:0 tvg-name="iEN Doros 08" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 08
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74099.ts
+#EXTINF:0 tvg-name="iEN Doros 09" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 09
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74098.ts
+#EXTINF:0 tvg-name="iEN Doros 10" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 10
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74097.ts
+#EXTINF:0 tvg-name="Kuwait 1" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/9e67d0213d766cf933ba3e93183d28d2.png",Kuwait 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10759.ts
+#EXTINF:0 tvg-name="Kuwait 2" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/80b481e6cf89c3c1596527944cf86209.png",Kuwait 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10758.ts
+#EXTINF:0 tvg-name="Kuwait AL Arabi" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/349817d7de6bf4ee84415d64aaed4d26.png",Kuwait AL Arabi
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74603.ts
+#EXTINF:0 tvg-name="Kuwait Ethraa" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/48f0b67336782c991ae3f6e428efaf5d.png",Kuwait Ethraa
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10755.ts
+#EXTINF:0 tvg-name="Kuwait Qurain" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/d24883cbd56c0196c294475196292019.png",Kuwait Qurain
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74604.ts
+#EXTINF:0 tvg-name=" Kuwait Drama" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/57c6b9803a49494a8413105b17948765.png", Kuwait Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74602.ts
+#EXTINF:0 tvg-name="AL Rai" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/4af52202f77beb11ba59ce2056aa7878.png",AL Rai
+http://38.cie-eg.com:80/live/pvr2001/26875326875/29667.ts
+#EXTINF:0 tvg-name="Funoon" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/d20b940d9a5055718823b2e47c843e1e.png",Funoon
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3163.ts
+#EXTINF:0 tvg-name="Al Maaly" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/89298b20406baf57e46855ac5bf16c8d.png",Al Maaly
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10705.ts
+#EXTINF:0 tvg-name="Shahed" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/1766642258170370f65b9f64bec51706.png",Shahed
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106132.ts
+#EXTINF:0 tvg-name="Adala" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/e236d54bba0669a8b86c2de90f93c6a6.png",Adala
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106133.ts
+#EXTINF:0 tvg-name="Marina" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/926a873265f78a93d30770c0d215eb21.png",Marina
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106134.ts
+#EXTINF:0 tvg-name="Al Bawadi" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/6cffaaa48b9547efea8539e7bee8df64.png",Al Bawadi
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106135.ts
+#EXTINF:0 tvg-name="Kuwait Sports" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/5baacbcc6ea2ca9a84290babd12d6f9a.png",Kuwait Sports
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106137.ts
+#EXTINF:0 tvg-name="Kuwait Sports Plus" group-title="Kuwait" tvg-logo="http://87.cie-eg.com:80/images/2ba9270a4998b6b7a8d7b1cf359fa893.png",Kuwait Sports Plus
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106138.ts
+#EXTINF:0 tvg-name="Qatar" group-title="Gulf" tvg-logo="http://38.cie-eg.com:80/images/6c62ed5fb912a12148b2ee084bd316ae.png",Qatar
+http://38.cie-eg.com:80/live/pvr2001/26875326875/229.ts
+#EXTINF:0 tvg-name="Qatar 2" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/36026294f85dcca8b266ea13cf6419b6.png",Qatar 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/76146.ts
+#EXTINF:0 tvg-name="Al Rayyan" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/4100fa639bbf553635d987286cb10645.png",Al Rayyan
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10734.ts
+#EXTINF:0 tvg-name="Al Rayyan Al Qadeem" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/84814dca0637aacf91bc49dc667721fc.png",Al Rayyan Al Qadeem
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16017.ts
+#EXTINF:0 tvg-name="Bahrain TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/ff3979459e12c63e4cae4c5db9425a51.png",Bahrain TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3169.ts
+#EXTINF:0 tvg-name="Bahrain International" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/483586ed9bbc4458f7bbe2a214b2b4f1.png",Bahrain International
+http://38.cie-eg.com:80/live/pvr2001/26875326875/100.ts
+#EXTINF:0 tvg-name="Yemen TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/c8e63a420ad60b9d44e66262e99cc62c.png",Yemen TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/29670.ts
+#EXTINF:0 tvg-name="Yemen 2 TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/c8e63a420ad60b9d44e66262e99cc62c.png",Yemen 2 TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10703.ts
+#EXTINF:0 tvg-name="Yemen Today" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/c95ddbdb7a746f1837ac82a64d7548fb.png",Yemen Today
+http://38.cie-eg.com:80/live/pvr2001/26875326875/29669.ts
+#EXTINF:0 tvg-name="Yemen Shabab" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/b88156d86826346965c996f0a3fe6aad.png",Yemen Shabab
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10574.ts
+#EXTINF:0 tvg-name="Sheba TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/0fd02ad21ca6738eb125bb791b1715b8.png",Sheba TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15974.ts
+#EXTINF:0 tvg-name="Aden TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/eccf6a69a36aee3a95e9d8e7c2bb88e9.png",Aden TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10714.ts
+#EXTINF:0 tvg-name="Aden Almustakilla" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/005020178601f67b378747cf25545b35.png",Aden Almustakilla
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74600.ts
+#EXTINF:0 tvg-name="Belqees" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/893147bfe65d611914c4093515545bfd.png",Belqees
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15987.ts
+#EXTINF:0 tvg-name="Al Saeeda" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/dad053f495ba4db563db3cfec84c625a.png",Al Saeeda
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10733.ts
+#EXTINF:0 tvg-name="Suhail TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/f5e38809c77beb549044a24f4c819486.png",Suhail TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10590.ts
+#EXTINF:0 tvg-name="AL Sahat" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/fee0bef9b66c004eda37ab612f8ab80d.png",AL Sahat
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81209.ts
+#EXTINF:0 tvg-name="Hadramout" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/bdf54351398d79e0915a85c716660e6a.png",Hadramout
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81208.ts
+#EXTINF:0 tvg-name="Hadramout 2" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/a86bb60699b18ffc431e603f499adea4.png",Hadramout 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74085.ts
+#EXTINF:0 tvg-name="Al Mahriah" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/c412974da2f0d0d036c9b624210b6acb.png",Al Mahriah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81207.ts
+#EXTINF:0 tvg-name="Al Maserah Mubasher" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/5216afa99dc95b113a3b4bdd7f10a63d.png",Al Maserah Mubasher
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74086.ts
+#EXTINF:0 tvg-name="Al Masirah" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/09ceded3fdd69c94b67888511653e070.png",Al Masirah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/82986.ts
+#EXTINF:0 tvg-name="Al Lahdhah" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/ed89eded7dfa89a8946c3e47da043db4.png",Al Lahdhah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/82988.ts
+#EXTINF:0 tvg-name="AL Hawyah" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/2cc82173a9262dbad0730998d007ea46.png",AL Hawyah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/82984.ts
+#EXTINF:0 tvg-name="AIC" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/65e2ed1383560d028dd28705e675a161.png",AIC
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16047.ts
+#EXTINF:0 tvg-name="Yemen Documentary" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/41aaaa57a6495174cfabf8eefc405755.png",Yemen Documentary
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10719.ts
+#EXTINF:0 tvg-name="Yemen Education TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/27ba02bb0a0d57380f816635ca5c6f71.png",Yemen Education TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15971.ts
+#EXTINF:0 tvg-name="Oman" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/217800ffa55a3973b13b2765672c458f.png",Oman
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3143.ts
+#EXTINF:0 tvg-name="Oman General HD" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/bf5aa95a2de9a122afa4b4b2a308e2e6.png",Oman General HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16019.ts
+#EXTINF:0 tvg-name="Oman Culture HD" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/13bafb302954bbdbcbe60c2717e65fc6.png",Oman Culture HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16020.ts
+#EXTINF:0 tvg-name="UTV Iraq HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/775ac7ac0bcbe7500be6843c9371228b.png",UTV Iraq HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/60623.ts
+#EXTINF:0 tvg-name="Iraqia News" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/61a4ee34dcf493726fecd91a4b90b380.png",Iraqia News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10630.ts
+#EXTINF:0 tvg-name="Al Iraqiya TV" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/42c5f4a160adb51b35aa1b49dbe364bc.png",Al Iraqiya TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3152.ts
+#EXTINF:0 tvg-name="Sumaria" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/9ead8c3a198a3adfd868e05d5d3f8025.png",Sumaria
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3131.ts
+#EXTINF:0 tvg-name="Al EItejah" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/4c700904b72cc32e76c3da8189ba4776.png",Al EItejah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10688.ts
+#EXTINF:0 tvg-name="Al Hurra Iraq" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/67936e25bc3e665b4a43e25a2a3e7e5f.png",Al Hurra Iraq
+http://38.cie-eg.com:80/live/pvr2001/26875326875/105.ts
+#EXTINF:0 tvg-name="AL Sharqiya HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/6f7a8eadf7a09d37250cc0ff794aa185.png",AL Sharqiya HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3007.ts
+#EXTINF:0 tvg-name="Al Sharqiya News" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/51dfb4267b60e6ab61eeae6fe129fc92.png",Al Sharqiya News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10670.ts
+#EXTINF:0 tvg-name="Iraq Future" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/26c26692ea1e5369d4015e272405754c.png",Iraq Future
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10544.ts
+#EXTINF:0 tvg-name="Al Aqila TV" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/257e5b54b866cc4e8769c33602cbda0d.png",Al Aqila TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10576.ts
+#EXTINF:0 tvg-name="Al Forat Tv" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/35c6ceef5c2a3ee812ae09b7af55363c.png",Al Forat Tv
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10693.ts
+#EXTINF:0 tvg-name="Al Ghadeer" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/bf0126dccad1e41b084fd450ed291a50.png",Al Ghadeer
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10565.ts
+#EXTINF:0 tvg-name="Iraqia Kurd" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/abc1ac8b98e910f12b2a96e2d129116d.png",Iraqia Kurd
+http://38.cie-eg.com:80/live/pvr2001/26875326875/922.ts
+#EXTINF:0 tvg-name="Salah Aden" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/8b850db9f144670de99bd4265f06b4cb.png",Salah Aden
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10708.ts
+#EXTINF:0 tvg-name="Iraq 24 HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/36cde2b5b700f82fc2e971dfe6ea6e24.png",Iraq 24 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3183.ts
+#EXTINF:0 tvg-name="AL Rasheed" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/40aada7c26f949db855a78736bc3bea9.png",AL Rasheed
+http://38.cie-eg.com:80/live/pvr2001/26875326875/5026.ts
+#EXTINF:0 tvg-name="Dijlah TV" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/7ea6b287f44353b3f68acc4fe35f210c.png",Dijlah TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10645.ts
+#EXTINF:0 tvg-name="Al Taghier HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/715a04ca2ef58ec388b4af638fef074b.png",Al Taghier HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16086.ts
+#EXTINF:0 tvg-name="Al Rafiden" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/86668d5cff8c945b888683382d0ce83c.png",Al Rafiden
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16042.ts
+#EXTINF:0 tvg-name="Al Qamar" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/792be8dcf4d1db08861f67af8975a116.png",Al Qamar
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15993.ts
+#EXTINF:0 tvg-name="Al Mawsleya" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/c3afee517e332f24a52d57b9a0b42192.png",Al Mawsleya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10680.ts
+#EXTINF:0 tvg-name="Al Masar" group-title="Iraq" tvg-logo="",Al Masar
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10682.ts
+#EXTINF:0 tvg-name="Al Baghdadia" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/305e866f6e3b5a40de41acd245393b3d.png",Al Baghdadia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74084.ts
+#EXTINF:0 tvg-name="Al Falujah" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/52f084492d07e33aec1ee62305f33ea6.png",Al Falujah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81183.ts
+#EXTINF:0 tvg-name="Al Talaa HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/fd456406745d816a45cae554c788e754.png",Al Talaa HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81186.ts
+#EXTINF:0 tvg-name="Al Wesam TV" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/3fd796974c3a647ecb2826dcdf20334e.png",Al Wesam TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81188.ts
+#EXTINF:0 tvg-name="Mawakeb" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/f405e1800c2e38915b17f5e84055e9b6.png",Mawakeb
+http://38.cie-eg.com:80/live/pvr2001/26875326875/208.ts
+#EXTINF:0 tvg-name="AL Nujaba TV" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/b3ecc84daf370480cbdd2c81a47bea2f.png",AL Nujaba TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10562.ts
+#EXTINF:0 tvg-name="Hawa Baghdad Drama" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/d1bfef51d001cf8e2557230f51f80fb3.png",Hawa Baghdad Drama
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72856.ts
+#EXTINF:0 tvg-name="Kids Edu" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/af7ffa8f35ff50975a002f4ec4b53cd4.png",Kids Edu
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10666.ts
+#EXTINF:0 tvg-name="Dijlah Zaman HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/c629d891b78684992e3f5b381fa11b57.png",Dijlah Zaman HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10597.ts
+#EXTINF:0 tvg-name="Dua" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/ae5f19c8ae9701680bf5fa59e6e64905.png",Dua
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73984.ts
+#EXTINF:0 tvg-name="Imam Hussein 2" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/206921b023a6c552b85c87087134693d.png",Imam Hussein 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73983.ts
+#EXTINF:0 tvg-name="Al Yaum TV HD" group-title="Syria" tvg-logo="http://87.cie-eg.com:80/images/a77d262d2394e5733b17710363818674.png",Al Yaum TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73982.ts
+#EXTINF:0 tvg-name="Awhad" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/9fcdf9b86cb120c2d71b4edf7f067639.png",Awhad
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73981.ts
+#EXTINF:0 tvg-name="Al Anwar 2" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/e08bafc70df54467553a32bb6a91ef97.png",Al Anwar 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/82987.ts
+#EXTINF:0 tvg-name="Imam Ali" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/d8d30563a5536aa2eb96c8659553259a.png",Imam Ali
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73980.ts
+#EXTINF:0 tvg-name="Nayanwa Alaan" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/1b0dcd21075454636ca818208ab5fee3.png",Nayanwa Alaan
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81956.ts
+#EXTINF:0 tvg-name="Inews TV HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/64c6b89a39ded2d58ea801a6d2c0a0c5.png",Inews TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81959.ts
+#EXTINF:0 tvg-name="Al Naeem" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/464fb6adc4d06ce2a280fe877cd36083.png",Al Naeem
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73978.ts
+#EXTINF:0 tvg-name="AL Anbar" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/88fe89d543d042eb9a470f34f8d1ca49.png",AL Anbar
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73977.ts
+#EXTINF:0 tvg-name="Al Shaaer TV" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/3dd3fe4b0dca6fd1787e3841386123ac.png",Al Shaaer TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73974.ts
+#EXTINF:0 tvg-name="OM Al Baneen TV" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/1a58204f3f0ae614c5b0d572e93b3165.png",OM Al Baneen TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74938.ts
+#EXTINF:0 tvg-name="Afaq" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/fe78198ae129606db2fe5c08d0a9e58a.png",Afaq
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73973.ts
+#EXTINF:0 tvg-name="Al Rabiaa Iraq" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/c75a752611c616625012656aef2c2021.png",Al Rabiaa Iraq
+http://38.cie-eg.com:80/live/pvr2001/26875326875/84481.ts
+#EXTINF:0 tvg-name="AL Rabiaa HD" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/c75a752611c616625012656aef2c2021.png",AL Rabiaa HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74415.ts
+#EXTINF:0 tvg-name="Iraqia Sport" group-title="Iraq" tvg-logo="http://87.cie-eg.com:80/images/dbc5926bca6196bc75407ff2937b7825.png",Iraqia Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3148.ts
+#EXTINF:0 tvg-name="Tunisna" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/4bd054a83dee2044f54872e2d1753edb.png",Tunisna
+http://38.cie-eg.com:80/live/pvr2001/26875326875/488.ts
+#EXTINF:0 tvg-name="Tunisia Nat 1" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/0e5483312b0510c50968bffcde4c2fd8.png",Tunisia Nat 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/511.ts
+#EXTINF:0 tvg-name="Tunisia Nat 2" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/364361520f487cfa9ba136be6395164c.png",Tunisia Nat 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/598.ts
+#EXTINF:0 tvg-name="El Hiwar El Tounsi" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/afdb0d7550154d9fa976da2dc0ee086d.png",El Hiwar El Tounsi
+http://38.cie-eg.com:80/live/pvr2001/26875326875/594.ts
+#EXTINF:0 tvg-name="Telvza TV" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/7ffa1513fd5259a4fd2cc30f80212a6f.png",Telvza TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15967.ts
+#EXTINF:0 tvg-name="Attessia" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/b20fce56b30aef9df8913ce891b01676.png",Attessia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10664.ts
+#EXTINF:0 tvg-name="Carthage TV" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/d68c35233d8d925a183eabcf939ff996.png",Carthage TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/489.ts
+#EXTINF:0 tvg-name="Hannibal" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/145880322cd7d751c1f32f6cbed4d5c8.png",Hannibal
+http://38.cie-eg.com:80/live/pvr2001/26875326875/244.ts
+#EXTINF:0 tvg-name="Nessma" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/053059e16272f0d8e6334bd696867f53.png",Nessma
+http://38.cie-eg.com:80/live/pvr2001/26875326875/97744.ts
+#EXTINF:0 tvg-name="Zaytoona" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/077f7e192cf8de61481c92aaf95e0417.png",Zaytoona
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10572.ts
+#EXTINF:0 tvg-name="Insen TV" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/9091858dd4c31c1bb1be12ce1246098c.png",Insen TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10689.ts
+#EXTINF:0 tvg-name="Tunisie Al Janoubia" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/f914296f06c070934244c3812a883e96.png",Tunisie Al Janoubia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/54907.ts
+#EXTINF:0 tvg-name="Al Mustakila" group-title="Tunisia" tvg-logo="http://87.cie-eg.com:80/images/d173defa2397486f74cec65dc0dcb611.png",Al Mustakila
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3189.ts
+#EXTINF:0 tvg-name="Algeria 1" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/7357049a64b7706d91193b2c3235a894.png",Algeria 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/103952.ts
+#EXTINF:0 tvg-name="Algeria 2" group-title="Algeria" tvg-logo="http://87.cie-eg.com/images/579a904f6f3bee1c9561e4b305a7d87c.png",Algeria 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/83529.ts
+#EXTINF:0 tvg-name="Algeria 3" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/1e14996094d375f4482ab0736edd798c.png",Algeria 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10494.ts
+#EXTINF:0 tvg-name="Algeria 4" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/8a5f95b59f024bb2643709bf900d84ae.png",Algeria 4
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10497.ts
+#EXTINF:0 tvg-name="Algeria 5" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/448add4ef4a30d097ec1902e337d0883.png",Algeria 5
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10496.ts
+#EXTINF:0 tvg-name="Algeria 6" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/d7dd3815240cbc87c63af2323bf5b6db.png",Algeria 6
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16076.ts
+#EXTINF:0 tvg-name="Algeria 7" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/4feb4463fa34ca55eedbdd9e7c74ea86.png",Algeria 7
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75236.ts
+#EXTINF:0 tvg-name="Algeria 8" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/7e887b251f26344e6fff64aabbf7f5c5.png",Algeria 8
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75237.ts
+#EXTINF:0 tvg-name="El Djazair N1" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/a543a6570b6040bddfe0b3eb60a4337f.png",El Djazair N1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10721.ts
+#EXTINF:0 tvg-name="El Watania TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/fdb2e1ee30ee2ea0a4f21b8761d890b7.png",El Watania TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75239.ts
+#EXTINF:0 tvg-name="Echourouk TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com/images/cb4c066478884c9403d9a3dea3e45653.png",Echourouk TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/221.ts
+#EXTINF:0 tvg-name="Echorouk News" group-title="Algeria" tvg-logo="http://87.cie-eg.com/images/d14034652ecc7eeae4f06675dab550ea.png",Echorouk News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3009.ts
+#EXTINF:0 tvg-name="EL bilad TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/11ff5edd00ed8ccd495e75efbe6a1c33.png",EL bilad TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10642.ts
+#EXTINF:0 tvg-name="Ennahar TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/0fd999cc32fcb71396058f4619d105ec.png",Ennahar TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/493.ts
+#EXTINF:0 tvg-name="El Hayat TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/5185937d5ddce2efea7f018a61a0a0ea.png",El Hayat TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75240.ts
+#EXTINF:0 tvg-name="EL Fadjr TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/ff2e4b3211b7afa81dd8719082991cad.png",EL Fadjr TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75238.ts
+#EXTINF:0 tvg-name="Bahia TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/4147fcba3b166ba39ab0d88afdbbb6b2.png",Bahia TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/60600.ts
+#EXTINF:0 tvg-name="AL ANIS" group-title="Algeria" tvg-logo="http://87.cie-eg.com/images/79558d36eda4ed7ee9901ceeadd319ce.png",AL ANIS
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72864.ts
+#EXTINF:0 tvg-name="AL 24 News" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/1afd3b49510a14568ff360aefcb05d92.png",AL 24 News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/94566.ts
+#EXTINF:0 tvg-name="Berbere TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/b2965385d4ff706fa82b6234ec153217.png",Berbere TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/584.ts
+#EXTINF:0 tvg-name="Samira TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/b48f9ab2f257925af740a760dddcac46.png",Samira TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3134.ts
+#EXTINF:0 tvg-name="Zahar TV" group-title="Algeria" tvg-logo="http://87.cie-eg.com/images/7f55ae10791dda782d1c899571320811.png",Zahar TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75241.ts
+#EXTINF:0 tvg-name="Jeel Dz TV HD" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/a35bf2355b2552d51169ce931791f0d8.png",Jeel Dz TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/94570.ts
+#EXTINF:0 tvg-name="El Heddaf" group-title="Algeria" tvg-logo="http://87.cie-eg.com:80/images/a6539b1be832de7e051efb2215b436b8.png",El Heddaf
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3129.ts
+#EXTINF:0 tvg-name="Canal Atlas" group-title="Morocco" tvg-logo="",Canal Atlas
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10492.ts
+#EXTINF:0 tvg-name="2M Maroc" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/39265d87325700dc49c51988ed106e81.png",2M Maroc
+http://38.cie-eg.com:80/live/pvr2001/26875326875/772.ts
+#EXTINF:0 tvg-name="M24" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/ae73f54d48081a25db81557b2fbd552d.png",M24
+http://38.cie-eg.com:80/live/pvr2001/26875326875/26241.ts
+#EXTINF:0 tvg-name="Al Maghribia" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/533b8742735bff4887f1ea0eda5ab13a.png",Al Maghribia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3181.ts
+#EXTINF:0 tvg-name="Al Maghribia FHD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/533b8742735bff4887f1ea0eda5ab13a.png",Al Maghribia FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72858.ts
+#EXTINF:0 tvg-name="Al Magharibia TV" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/533b8742735bff4887f1ea0eda5ab13a.png",Al Magharibia TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/94571.ts
+#EXTINF:0 tvg-name="Al Aoula Inter" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/37fce50a68b670fc94fa5f3aabda8963.png",Al Aoula Inter
+http://38.cie-eg.com:80/live/pvr2001/26875326875/773.ts
+#EXTINF:0 tvg-name="Al Aoula Inter HD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/37fce50a68b670fc94fa5f3aabda8963.png",Al Aoula Inter HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72857.ts
+#EXTINF:0 tvg-name="Laayoune TV" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/97a135a28f123481e6cde7e762cf8686.png",Laayoune TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72867.ts
+#EXTINF:0 tvg-name="Laayoune TV HD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/97a135a28f123481e6cde7e762cf8686.png",Laayoune TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72868.ts
+#EXTINF:0 tvg-name="Tele Maroc" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/3a958e848f9e676b14d0f8c874720432.png",Tele Maroc
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10511.ts
+#EXTINF:0 tvg-name="TV5 Monde Orient HD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/9122a2a4b782e501b123b45d0b840862.png",TV5 Monde Orient HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74631.ts
+#EXTINF:0 tvg-name="Arriadia" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/285a578d445b02200f639040ec88649c.png",Arriadia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3126.ts
+#EXTINF:0 tvg-name="Arryadia HD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/285a578d445b02200f639040ec88649c.png",Arryadia HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72860.ts
+#EXTINF:0 tvg-name="Athaqafia" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/b4fe5c6eceb6a98efb74bef85b0a5c53.png",Athaqafia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3149.ts
+#EXTINF:0 tvg-name="Athaqafia FHD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/b4fe5c6eceb6a98efb74bef85b0a5c53.png",Athaqafia FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72859.ts
+#EXTINF:0 tvg-name="Assadissa" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/29cafdd6198369adc744d0c273dc057a.png",Assadissa
+http://38.cie-eg.com:80/live/pvr2001/26875326875/20.ts
+#EXTINF:0 tvg-name="Assadissa HD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/29cafdd6198369adc744d0c273dc057a.png",Assadissa HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72861.ts
+#EXTINF:0 tvg-name="Tamazight" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/bea48b8ecfc403acff20bc0c6af433e8.png",Tamazight
+http://38.cie-eg.com:80/live/pvr2001/26875326875/107.ts
+#EXTINF:0 tvg-name="Tamazight HD" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/bea48b8ecfc403acff20bc0c6af433e8.png",Tamazight HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72863.ts
+#EXTINF:0 tvg-name="Medi 1 TV Arabic" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/75658876bfecff34d42747df63407cf8.png",Medi 1 TV Arabic
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16003.ts
+#EXTINF:0 tvg-name="Medi1 TV Maghreb" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/75658876bfecff34d42747df63407cf8.png",Medi1 TV Maghreb
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72862.ts
+#EXTINF:0 tvg-name="Medi 1 TV Afrique" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/f4fd1c9fa724dc22b9bcf6ce570269d0.png",Medi 1 TV Afrique
+http://38.cie-eg.com:80/live/pvr2001/26875326875/767.ts
+#EXTINF:0 tvg-name="Al Ons TV" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/fd6f4786eaedafda87677801ef5ec6dd.png",Al Ons TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/40270.ts
+#EXTINF:0 tvg-name="Arabica" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/116dfe0993caf763ce2812f861fb7d2f.png",Arabica
+http://38.cie-eg.com:80/live/pvr2001/26875326875/365.ts
+#EXTINF:0 tvg-name="Chada" group-title="Morocco" tvg-logo="http://87.cie-eg.com:80/images/329526c93537e4659fe3154559cc95ba.png",Chada
+http://38.cie-eg.com:80/live/pvr2001/26875326875/40269.ts
+#EXTINF:0 tvg-name="Libya AL Watnieh" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/40d78c0d91232c8c9d237976671bcc26.png",Libya AL Watnieh
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16030.ts
+#EXTINF:0 tvg-name="AL Masar TV HD" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/3b6b0ee90e8fa4ce35947f3b0650de7a.png",AL Masar TV HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10513.ts
+#EXTINF:0 tvg-name="Libya WTV" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/35151996e45291ec6ee991e73895a47d.png",Libya WTV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10535.ts
+#EXTINF:0 tvg-name="Libya Alhrar HD" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/99d515a3e65698162be6bb15e02f669a.png",Libya Alhrar HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3146.ts
+#EXTINF:0 tvg-name="Salam" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/9190e86bc3613b13dd196851b75f100a.png",Salam
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10512.ts
+#EXTINF:0 tvg-name="Libya Al Rasmeya" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/14cad881f9a89b1d243e5acf2606cc6a.png",Libya Al Rasmeya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3145.ts
+#EXTINF:0 tvg-name="Libya AL Hadath" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/432d059559a706ce4b61b144a553ed24.png",Libya AL Hadath
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10563.ts
+#EXTINF:0 tvg-name="Libya AL Mustaqbal" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/a642d1cbc4094c40a3e525627b6059a0.png",Libya AL Mustaqbal
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81317.ts
+#EXTINF:0 tvg-name="Libya Education" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/f6183953828c52ac09b534d9c0300732.png",Libya Education
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10495.ts
+#EXTINF:0 tvg-name="New Libya" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/0f05d836c9e80b9558421719491927d7.png",New Libya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/82985.ts
+#EXTINF:0 tvg-name="Tanasuh TV" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/d216cb3ebd01a9c6339ecb89b3392e0e.png",Tanasuh TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81318.ts
+#EXTINF:0 tvg-name="Libya Sport" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/64f269451c08e23ae4e36835bc1fad67.png",Libya Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/63781.ts
+#EXTINF:0 tvg-name="Libya Sport 2" group-title="Libya" tvg-logo="http://87.cie-eg.com:80/images/e8910fa9e4c1add9456c5758f51ffb93.png",Libya Sport 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/85541.ts
+#EXTINF:0 tvg-name="Sudan TV" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/386bbcb7c35c42c19440fcdcf84cfb30.png",Sudan TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3005.ts
+#EXTINF:0 tvg-name="Khartoum" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/febb5631aad9c16453cb57768431cad3.png",Khartoum
+http://38.cie-eg.com:80/live/pvr2001/26875326875/54406.ts
+#EXTINF:0 tvg-name="Al Zrga TV" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/9dafe6d34710f0e177b13722eb45f870.png",Al Zrga TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/439.ts
+#EXTINF:0 tvg-name="kassala" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/6bb4ba929d26387fa543cb4ce3cda36c.png",kassala
+http://38.cie-eg.com:80/live/pvr2001/26875326875/605.ts
+#EXTINF:0 tvg-name="Al Shamalia " group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/13781531a7b22d04de99186375b9fdd2.png",Al Shamalia 
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10741.ts
+#EXTINF:0 tvg-name="SSBC" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/f8ad91d067f7993242da5de1891a88d3.png",SSBC
+http://38.cie-eg.com:80/live/pvr2001/26875326875/103963.ts
+#EXTINF:0 tvg-name="Al Balad" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/f150e20420766cb4419704d63067821b.png",Al Balad
+http://38.cie-eg.com:80/live/pvr2001/26875326875/103964.ts
+#EXTINF:0 tvg-name="Al Watania 24" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/54cc9d5451049ff8986a40efc9cb6bcf.png",Al Watania 24
+http://38.cie-eg.com:80/live/pvr2001/26875326875/103965.ts
+#EXTINF:0 tvg-name="Sudan Edu" group-title="Sudan" tvg-logo="http://87.cie-eg.com:80/images/287ea8e2f507c91e95f8c3f4e339eab8.png",Sudan Edu
+http://38.cie-eg.com:80/live/pvr2001/26875326875/26237.ts
+#EXTINF:0 tvg-name="Al Arabiya" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/0eaf31c14d5d8f8b48dc2166d7881fa3.png",Al Arabiya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/729.ts
+#EXTINF:0 tvg-name="Al Arabia Hadath" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/5441b614ee413aeb520a50ada2cfa2ee.png",Al Arabia Hadath
+http://38.cie-eg.com:80/live/pvr2001/26875326875/756.ts
+#EXTINF:0 tvg-name="Al Arabiya Business" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/0eaf31c14d5d8f8b48dc2166d7881fa3.png",Al Arabiya Business
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3164.ts
+#EXTINF:0 tvg-name="Al Jazeera" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/dc419b806c4af728fba628bb13854c71.png",Al Jazeera
+http://38.cie-eg.com:80/live/pvr2001/26875326875/104.ts
+#EXTINF:0 tvg-name="Al Jazeera Mubasher" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/5733e60fc923f8b034429c04ef4eafbc.png",Al Jazeera Mubasher
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3124.ts
+#EXTINF:0 tvg-name="Al Jazeera International" group-title="News" tvg-logo="http://38.cie-eg.com:80/images/aaaa73a2da62ba72cfd1efd6f2a35c26.png",Al Jazeera International
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106.ts
+#EXTINF:0 tvg-name="Al Jazeera Documentry" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/41443d8b9153916646224ab61291547d.png",Al Jazeera Documentry
+http://38.cie-eg.com:80/live/pvr2001/26875326875/2.ts
+#EXTINF:0 tvg-name="Al Jazeera Documentry 4K" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/41443d8b9153916646224ab61291547d.png",Al Jazeera Documentry 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73507.ts
+#EXTINF:0 tvg-name="Sky News Arabia" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/b60ec6878280fd219b1c80785d1630f3.png",Sky News Arabia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/215.ts
+#EXTINF:0 tvg-name="Al Hadath Al Youm" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/8c0d7cd5ff303d1fa42f887a68e52b84.png",Al Hadath Al Youm
+http://38.cie-eg.com:80/live/pvr2001/26875326875/75000.ts
+#EXTINF:0 tvg-name="Al Qahera News HD" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/f47c72fff0bdc75e7bd68e7d97379bcb.png",Al Qahera News HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/87644.ts
+#EXTINF:0 tvg-name="Nile News" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/ba64c77c31c1fb3799a0723698b34d0d.png",Nile News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/17.ts
+#EXTINF:0 tvg-name="Nile TV" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/ade801e5fff69a57a6a52785d4019812.png",Nile TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/219.ts
+#EXTINF:0 tvg-name="AL AAN" group-title="News" tvg-logo="",AL AAN
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3191.ts
+#EXTINF:0 tvg-name="Cnbc Arabiya" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/10dd2cb1ac3dd6300460634fd056bc24.png",Cnbc Arabiya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/232.ts
+#EXTINF:0 tvg-name="Russia Al Yaum" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/022affc2fb95809ee7604e03de18dd65.png",Russia Al Yaum
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10601.ts
+#EXTINF:0 tvg-name="BBC Arabic" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/1a7939661b3d02001b4dc161db9d1ae4.png",BBC Arabic
+http://38.cie-eg.com:80/live/pvr2001/26875326875/6.ts
+#EXTINF:0 tvg-name="BBC World" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/4e86612b93a7d34a78b5924a874cce7e.png",BBC World
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10659.ts
+#EXTINF:0 tvg-name="Al Hurra" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/2821a4adf0c3bda7463ac89b6bd1b325.png",Al Hurra
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3185.ts
+#EXTINF:0 tvg-name="Al Hiwar TV" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/d85ed635b0d838fa92d790081ae47fc1.png",Al Hiwar TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/54089.ts
+#EXTINF:0 tvg-name="CNN" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/2435a45b85628172c5a47122144a7c67.png",CNN
+http://38.cie-eg.com:80/live/pvr2001/26875326875/1.ts
+#EXTINF:0 tvg-name="Sky News" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/029e7d908fee21a90388c05cc8d85d18.png",Sky News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73866.ts
+#EXTINF:0 tvg-name="Fox News" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/4c6973c18f9d819ad19c9db8a32f4421.png",Fox News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/84825.ts
+#EXTINF:0 tvg-name="DW TV Arabia" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/6e2a14e72d69d4a461bf9a0fc7776709.png",DW TV Arabia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/610.ts
+#EXTINF:0 tvg-name="France 24" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/8b945bd8b9a76710faabb97db96e5dbc.png",France 24
+http://38.cie-eg.com:80/live/pvr2001/26875326875/214.ts
+#EXTINF:0 tvg-name="EuroNews" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/36781a1e4929430a3df3a0ff682612f4.png",EuroNews
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10729.ts
+#EXTINF:0 tvg-name="TRT Elarabiye" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/b35fd99fdd57aa53dc671fc4f4637c1d.png",TRT Elarabiye
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10580.ts
+#EXTINF:0 tvg-name="Al Ghad HD" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/1afef41060af29aef1d7d07b3bdbbe5c.png",Al Ghad HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16085.ts
+#EXTINF:0 tvg-name="AL Araby TV" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/d6cb831f1d824a484d7a0cc8681c8841.png",AL Araby TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16010.ts
+#EXTINF:0 tvg-name="AL Araby 2" group-title="News" tvg-logo="http://87.cie-eg.com/images/fb2cfeaaaec48da27ca48624dbe926a1.png",AL Araby 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73502.ts
+#EXTINF:0 tvg-name="Mekameleen" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/6a92d7bc9c15940a060610c66dd5c87b.png",Mekameleen
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10540.ts
+#EXTINF:0 tvg-name="El Sharq" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/752bb0eae31eb63e6abd1f6f28dc3295.png",El Sharq
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16075.ts
+#EXTINF:0 tvg-name="Al Shoub" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/790d5705cf0122904b108a9b5c254ed6.png",Al Shoub
+http://38.cie-eg.com:80/live/pvr2001/26875326875/72100.ts
+#EXTINF:0 tvg-name="Watan TV" group-title="News" tvg-logo="http://87.cie-eg.com:80/images/c2fb4947cef719166f390d35e8ffcc7a.png",Watan TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10528.ts
+#EXTINF:0 tvg-name="Rotana Kids" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/e1e1d3d40573127e9ee0480caf1283d6.png",Rotana Kids
+http://38.cie-eg.com:80/live/pvr2001/26875326875/64772.ts
+#EXTINF:0 tvg-name="Rotana Kids FHD" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/e1e1d3d40573127e9ee0480caf1283d6.png",Rotana Kids FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73458.ts
+#EXTINF:0 tvg-name="Baraeim" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/fdf6915656fffc05671fc351e3d7d3f1.png",Baraeim
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10660.ts
+#EXTINF:0 tvg-name="Jeem" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/c24d44ee61a892ea7227c247b8b40b1d.png",Jeem
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10707.ts
+#EXTINF:0 tvg-name="CN Arabia" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/5df639d21989f1f689be1ae355d942e5.png",CN Arabia
+http://38.cie-eg.com:80/live/pvr2001/26875326875/609.ts
+#EXTINF:0 tvg-name="CN Arabia FHD" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/5df639d21989f1f689be1ae355d942e5.png",CN Arabia FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73456.ts
+#EXTINF:0 tvg-name="Space Toon" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/1c04f20ee111842ea722aa9ef4b995eb.png",Space Toon
+http://38.cie-eg.com:80/live/pvr2001/26875326875/494.ts
+#EXTINF:0 tvg-name="Space Toon FHD" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/1c04f20ee111842ea722aa9ef4b995eb.png",Space Toon FHD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73457.ts
+#EXTINF:0 tvg-name="Karameesh" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/719d540efc8947fc39fa8fb57afd245d.png",Karameesh
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10626.ts
+#EXTINF:0 tvg-name="Toyor AL Janah" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/5cf4d03ebd370dbf8dfcabf9b5fa2cf1.png",Toyor AL Janah
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3161.ts
+#EXTINF:0 tvg-name="Shehab" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/c4049763bc96a38a437ff9c6761f56b2.png",Shehab
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15951.ts
+#EXTINF:0 tvg-name="TAHA" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/30d8cf1b34c38709921eeb3d49bde15b.png",TAHA
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3151.ts
+#EXTINF:0 tvg-name="4Kids" group-title="Kids" tvg-logo="",4Kids
+http://38.cie-eg.com:80/live/pvr2001/26875326875/81184.ts
+#EXTINF:0 tvg-name="Atfal Mawaheb" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/6e64864f3df3b0649947b56d9d4cd3f3.png",Atfal Mawaheb
+http://38.cie-eg.com:80/live/pvr2001/26875326875/4047.ts
+#EXTINF:0 tvg-name="HodHod" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/0ef2e76d4a8e485eb5dcf088dbf2bcf3.png",HodHod
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15970.ts
+#EXTINF:0 tvg-name="Majid Kids TV" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/f9eba4942b47e18c34fb41e3653cc5f1.png",Majid Kids TV
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16012.ts
+#EXTINF:0 tvg-name="Wanasat Baby" group-title="Kids" tvg-logo="http://87.cie-eg.com:80/images/be559d0a2966ddee76e2101f0def656f.png",Wanasat Baby
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106136.ts
+#EXTINF:0 tvg-name="Al Wathaeqya" group-title="Egypt" tvg-logo="http://87.cie-eg.com:80/images/2e4c20a852023fb01ad6f367a03b741f.png",Al Wathaeqya
+http://38.cie-eg.com:80/live/pvr2001/26875326875/106055.ts
+#EXTINF:0 tvg-name="MBC+ eLife HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/4af52202f77beb11ba59ce2056aa7878.jpg",MBC+ eLife HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/108756.ts
+#EXTINF:0 tvg-name="Rotana M+ HD" group-title="MBC Rotana ART" tvg-logo="http://87.cie-eg.com:80/images/43381c5dfb6820d4b57d0e8343feb925.png",Rotana M+ HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/67537.ts
+#EXTINF:0 tvg-name="Al Mashhad" group-title="Emarat" tvg-logo="http://87.cie-eg.com:80/images/9f610287650343ab1d4c53de20b0de76.png",Al Mashhad
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10656.ts
+#EXTINF:0 tvg-name="iEN Doros 03" group-title="Gulf" tvg-logo="http://87.cie-eg.com:80/images/81c4155899ac55b57efb5bfa021f5b85.png",iEN Doros 03
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74104.ts
+#EXTINF:0 tvg-name="Ana Syria" group-title="Syria" tvg-logo="",Ana Syria
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10583.ts
+#EXTINF:0 tvg-name="[DE] Bundesliga 2 AR HD" group-title="Sports" tvg-logo="",[DE] Bundesliga 2 AR HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/252.ts
+#EXTINF:0 tvg-name="beIN Sport 1 HD" group-title="Sports" tvg-logo="http://38.cie-eg.com:80/images/8323c27089f14a50598a3feae970e09d.png",beIN Sport 1 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15463.ts
+#EXTINF:0 tvg-name="beIN Sport 2 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/c630188612dc4c2b9f75b54a83d4f00e.png",beIN Sport 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15464.ts
+#EXTINF:0 tvg-name="beIN Sport 3 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/ad4218383d1a475ff036d0dcc6e42dd4.png",beIN Sport 3 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15470.ts
+#EXTINF:0 tvg-name="beIN Sport 4 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/6ac147e4826eb2ceb200911bab5a3c43.png",beIN Sport 4 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15467.ts
+#EXTINF:0 tvg-name="beIN Sport 5 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/13743b0f18d402235c555168b8e3ba0a.png",beIN Sport 5 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15468.ts
+#EXTINF:0 tvg-name="beIN Sport 6 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/80ee41920458704fdea6b88732aaa71a.png",beIN Sport 6 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15466.ts
+#EXTINF:0 tvg-name="beIN Sport 7 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/e9723c65b3ad7a612dbc7b0e7aa57e64.png",beIN Sport 7 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15472.ts
+#EXTINF:0 tvg-name="beIN Sport 8 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/96056ed0e33cf766e5c9ab75835612f6.png",beIN Sport 8 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15471.ts
+#EXTINF:0 tvg-name="beIN Sport 9 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/2c42ff524a4150149332d604c7c8ecf2.png",beIN Sport 9 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15469.ts
+#EXTINF:0 tvg-name="beIN Sport 1 EN HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/67a12432227d720702824a740b8fd123.png",beIN Sport 1 EN HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/397.ts
+#EXTINF:0 tvg-name="beIN Sport 2 EN HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/a74ea1c83b3513a3c04f12c31d2ab224.png",beIN Sport 2 EN HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/399.ts
+#EXTINF:0 tvg-name="beIN Sport 1 FR HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/6cc688411af0b14aa5483e4e0162fa89.png",beIN Sport 1 FR HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74951.ts
+#EXTINF:0 tvg-name="beIN Sport 2 FR HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/d845d0d23323c1a41dbf5d313573e2d7.png",beIN Sport 2 FR HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74950.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 1 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/a7b72d2cdde78e404bf9bad377076921.png",beIN Sport Afc 1 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95603.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 2 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/a4dfea47cc0a1f2372dc2b0dd270cea1.png",beIN Sport Afc 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95604.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 3 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/919dba0d4a074ecc2a618e96a500738d.png",beIN Sport Afc 3 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95605.ts
+#EXTINF:0 tvg-name="beIN Sport 1 Xtra HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/bf8fa3fb1bf5966168875913bc3dca91.png",beIN Sport 1 Xtra HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74952.ts
+#EXTINF:0 tvg-name="beIN Sport 2 Xtra HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/0fe288b668b6b11a2c2b6fa1607317e4.png",beIN Sport 2 Xtra HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74949.ts
+#EXTINF:0 tvg-name="beIN Sport 3 Xtra HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/7242da18e3a0de9e8baf9ce1f6e8ee4c.png",beIN Sport 3 Xtra HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/15465.ts
+#EXTINF:0 tvg-name="beIN Sport 1 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/8323c27089f14a50598a3feae970e09d.png",beIN Sport 1 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/67446.ts
+#EXTINF:0 tvg-name="beIN Sport 2 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/c630188612dc4c2b9f75b54a83d4f00e.png",beIN Sport 2 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69337.ts
+#EXTINF:0 tvg-name="beIN Sport 3 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/ad4218383d1a475ff036d0dcc6e42dd4.png",beIN Sport 3 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69343.ts
+#EXTINF:0 tvg-name="beIN Sport 4 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/6ac147e4826eb2ceb200911bab5a3c43.png",beIN Sport 4 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69338.ts
+#EXTINF:0 tvg-name="beIN Sport 5 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/13743b0f18d402235c555168b8e3ba0a.png",beIN Sport 5 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69341.ts
+#EXTINF:0 tvg-name="beIN Sport 6 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/80ee41920458704fdea6b88732aaa71a.png",beIN Sport 6 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69339.ts
+#EXTINF:0 tvg-name="beIN Sport 7 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/e9723c65b3ad7a612dbc7b0e7aa57e64.png",beIN Sport 7 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69345.ts
+#EXTINF:0 tvg-name="beIN Sport 8 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/96056ed0e33cf766e5c9ab75835612f6.png",beIN Sport 8 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69344.ts
+#EXTINF:0 tvg-name="beIN Sport 9 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/2c42ff524a4150149332d604c7c8ecf2.png",beIN Sport 9 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69342.ts
+#EXTINF:0 tvg-name="beIN Sport 1 EN 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/67a12432227d720702824a740b8fd123.png",beIN Sport 1 EN 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69346.ts
+#EXTINF:0 tvg-name="beIN Sport 2 EN 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/a74ea1c83b3513a3c04f12c31d2ab224.png",beIN Sport 2 EN 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69347.ts
+#EXTINF:0 tvg-name="beIN Sport 1 FR 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/6cc688411af0b14aa5483e4e0162fa89.png",beIN Sport 1 FR 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74956.ts
+#EXTINF:0 tvg-name="beIN Sport 2 FR 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/d845d0d23323c1a41dbf5d313573e2d7.png",beIN Sport 2 FR 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74955.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 1 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/a7b72d2cdde78e404bf9bad377076921.png",beIN Sport Afc 1 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95609.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 2 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/a4dfea47cc0a1f2372dc2b0dd270cea1.png",beIN Sport Afc 2 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95610.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 3 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/919dba0d4a074ecc2a618e96a500738d.png",beIN Sport Afc 3 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95611.ts
+#EXTINF:0 tvg-name="beIN Sport 1 Xtra 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/bf8fa3fb1bf5966168875913bc3dca91.png",beIN Sport 1 Xtra 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69340.ts
+#EXTINF:0 tvg-name="beIN Sport 2 Xtra 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/0fe288b668b6b11a2c2b6fa1607317e4.png",beIN Sport 2 Xtra 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/69348.ts
+#EXTINF:0 tvg-name="beIN Sport 1 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/8323c27089f14a50598a3feae970e09d.png",beIN Sport 1 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/180.ts
+#EXTINF:0 tvg-name="beIN Sport 2 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/c630188612dc4c2b9f75b54a83d4f00e.png",beIN Sport 2 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/178.ts
+#EXTINF:0 tvg-name="beIN Sport 3 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/ad4218383d1a475ff036d0dcc6e42dd4.png",beIN Sport 3 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/4119.ts
+#EXTINF:0 tvg-name="beIN Sport 4 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/6ac147e4826eb2ceb200911bab5a3c43.png",beIN Sport 4 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3075.ts
+#EXTINF:0 tvg-name="beIN Sport 5 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/13743b0f18d402235c555168b8e3ba0a.png",beIN Sport 5 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3078.ts
+#EXTINF:0 tvg-name="beIN Sport 6 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/80ee41920458704fdea6b88732aaa71a.png",beIN Sport 6 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3076.ts
+#EXTINF:0 tvg-name="beIN Sport 7 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/e9723c65b3ad7a612dbc7b0e7aa57e64.png",beIN Sport 7 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/4121.ts
+#EXTINF:0 tvg-name="beIN Sport 8 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/96056ed0e33cf766e5c9ab75835612f6.png",beIN Sport 8 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/4120.ts
+#EXTINF:0 tvg-name="beIN Sport 9 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/2c42ff524a4150149332d604c7c8ecf2.png",beIN Sport 9 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3079.ts
+#EXTINF:0 tvg-name="beIN Sport 1 EN SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/67a12432227d720702824a740b8fd123.png",beIN Sport 1 EN SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/387.ts
+#EXTINF:0 tvg-name="beIN Sport 2 EN SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/a74ea1c83b3513a3c04f12c31d2ab224.png",beIN Sport 2 EN SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/385.ts
+#EXTINF:0 tvg-name="beIN Sport 1 FR SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/6cc688411af0b14aa5483e4e0162fa89.png",beIN Sport 1 FR SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74946.ts
+#EXTINF:0 tvg-name="beIN Sport 2 FR SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/d845d0d23323c1a41dbf5d313573e2d7.png",beIN Sport 2 FR SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74945.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 1 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/a7b72d2cdde78e404bf9bad377076921.png",beIN Sport Afc 1 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95606.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 2 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/a4dfea47cc0a1f2372dc2b0dd270cea1.png",beIN Sport Afc 2 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95607.ts
+#EXTINF:0 tvg-name="beIN Sport Afc 3 SD" group-title="Sports" tvg-logo="http://87.cie-eg.com/images/919dba0d4a074ecc2a618e96a500738d.png",beIN Sport Afc 3 SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/95608.ts
+#EXTINF:0 tvg-name="beIN Sport 1 Xtra SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/bf8fa3fb1bf5966168875913bc3dca91.png",beIN Sport 1 Xtra SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3077.ts
+#EXTINF:0 tvg-name="beIN Sport 2 Xtra SD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/0fe288b668b6b11a2c2b6fa1607317e4.png",beIN Sport 2 Xtra SD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74947.ts
+#EXTINF:0 tvg-name="beIN Sports" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/131fc3e0a7c85f5fb45dca037ca254a0.png",beIN Sports
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10643.ts
+#EXTINF:0 tvg-name="beIN Sports 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/131fc3e0a7c85f5fb45dca037ca254a0.png",beIN Sports 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73516.ts
+#EXTINF:0 tvg-name="beIN Sport News" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/edeadd40ed1cdeb37031a56a8fa4e811.png",beIN Sport News
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10538.ts
+#EXTINF:0 tvg-name="beIN Sport News 4K" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/edeadd40ed1cdeb37031a56a8fa4e811.png",beIN Sport News 4K
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73515.ts
+#EXTINF:0 tvg-name="beIN Sport NBA" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/07a6a3216a0ce4e0812b787ddadc8ac3.png",beIN Sport NBA
+http://38.cie-eg.com:80/live/pvr2001/26875326875/74954.ts
+#EXTINF:0 tvg-name="ON Sport 1 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/8784fceed042e76f7d3770d3c5ba8fd1.png",ON Sport 1 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/199.ts
+#EXTINF:0 tvg-name="ON Sport 2 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/89468ce8637ad3c4f38de6084175a436.png",ON Sport 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/602.ts
+#EXTINF:0 tvg-name="ON Sport Plus" group-title="Sports" tvg-logo="",ON Sport Plus
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73511.ts
+#EXTINF:0 tvg-name="Al Ahly" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/fe9b6ce4861eb270d30d5cd6f6786639.png",Al Ahly
+http://38.cie-eg.com:80/live/pvr2001/26875326875/600.ts
+#EXTINF:0 tvg-name="Zamalek Sports" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/8cd4b037dac1ec21d18dfc970ea0d557.png",Zamalek Sports
+http://38.cie-eg.com:80/live/pvr2001/26875326875/60045.ts
+#EXTINF:0 tvg-name="Nile Sport" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/8c9d4c7c728ea9bf03461c853d75d58d.png",Nile Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/604.ts
+#EXTINF:0 tvg-name="Dubai Sport 1" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/b0d5c849ef419e2c6a5545cb2a217645.png",Dubai Sport 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/58688.ts
+#EXTINF:0 tvg-name="Dubai Sport 2" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/b0d5c849ef419e2c6a5545cb2a217645.png",Dubai Sport 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/101.ts
+#EXTINF:0 tvg-name="Dubai Sport 3" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/b0d5c849ef419e2c6a5545cb2a217645.png",Dubai Sport 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/495.ts
+#EXTINF:0 tvg-name="Dubai Racing 1 HD" group-title="Sports" tvg-logo="",Dubai Racing 1 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16011.ts
+#EXTINF:0 tvg-name="Dubai Racing 2 HD" group-title="Sports" tvg-logo="",Dubai Racing 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73509.ts
+#EXTINF:0 tvg-name="AD Sport 1" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/175eed4636e745540568b9fe7a84be2b.png",AD Sport 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3193.ts
+#EXTINF:0 tvg-name="AD Sport 2" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/52c73af5e80c9b3433c7a72de1c40c16.png",AD Sport 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/3192.ts
+#EXTINF:0 tvg-name="Sharjah Sport" group-title="Sports" tvg-logo="",Sharjah Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/102632.ts
+#EXTINF:0 tvg-name="YAS Sport" group-title="Sports" tvg-logo="https://xpic.webox-eg.com/ar/bein/on_sport.gif",YAS Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/25150.ts
+#EXTINF:0 tvg-name="Thmanayah 1" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/927b1d4320751e087a28f478ac757a9c.png",Thmanayah 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/251.ts
+#EXTINF:0 tvg-name="Thmanayah 2" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/927b1d4320751e087a28f478ac757a9c.png",Thmanayah 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/250.ts
+#EXTINF:0 tvg-name="Thmanayah 3" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/927b1d4320751e087a28f478ac757a9c.png",Thmanayah 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/256.ts
+#EXTINF:0 tvg-name="KSA Sport 1 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/54bccfaf8b7858a2842e8ca407200d2e.png",KSA Sport 1 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10752.ts
+#EXTINF:0 tvg-name="KSA Sport 2 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/8ed1d4d7454ae3e84c1ef624782a1cc6.png",KSA Sport 2 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10751.ts
+#EXTINF:0 tvg-name="KSA Sport 3 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/501fe2db5505f3f40283031de3ddfb5b.png",KSA Sport 3 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16031.ts
+#EXTINF:0 tvg-name="KSA Sport 4 HD" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/d5c6f70a079b45bd1a95391fd7469ef5.png",KSA Sport 4 HD
+http://38.cie-eg.com:80/live/pvr2001/26875326875/58402.ts
+#EXTINF:0 tvg-name="Kuwait Sport" group-title="Sports" tvg-logo="",Kuwait Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10754.ts
+#EXTINF:0 tvg-name="Kuwait Sport Plus" group-title="Sports" tvg-logo="",Kuwait Sport Plus
+http://38.cie-eg.com:80/live/pvr2001/26875326875/10757.ts
+#EXTINF:0 tvg-name="Al kass One" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/9218bf93c7ca5f9806c020233f5a23a1.png",Al kass One
+http://38.cie-eg.com:80/live/pvr2001/26875326875/25460.ts
+#EXTINF:0 tvg-name="Al kass Two" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/0600685ab8b1cbb6e2f54cda0ac49baf.png",Al kass Two
+http://38.cie-eg.com:80/live/pvr2001/26875326875/25461.ts
+#EXTINF:0 tvg-name="Al kass Three" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/840a8a419cd1598f0d3faeb972ec1bbb.png",Al kass Three
+http://38.cie-eg.com:80/live/pvr2001/26875326875/255.ts
+#EXTINF:0 tvg-name="Al kass Four" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/98d8e4bef715a3a54e9dd1ea469d5830.png",Al kass Four
+http://38.cie-eg.com:80/live/pvr2001/26875326875/588.ts
+#EXTINF:0 tvg-name="Al kass Five" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/b071e1848bbe8793b0ffeca7f4a15f5d.png",Al kass Five
+http://38.cie-eg.com:80/live/pvr2001/26875326875/73513.ts
+#EXTINF:0 tvg-name="Al Kass Six" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/a80b35dd00a27ef17c7698e13c106c11.png",Al Kass Six
+http://38.cie-eg.com:80/live/pvr2001/26875326875/109075.ts
+#EXTINF:0 tvg-name="Bahrain Sport 1" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/b553600b268b80d73642ed9d903fb0cd.png",Bahrain Sport 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/587.ts
+#EXTINF:0 tvg-name="Bahrain Sport 2" group-title="Sports" tvg-logo="http://87.cie-eg.com:80/images/45adbe928229485950677671b6575a4e.png",Bahrain Sport 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/12.ts
+#EXTINF:0 tvg-name="Oman Sport" group-title="Sports" tvg-logo="",Oman Sport
+http://38.cie-eg.com:80/live/pvr2001/26875326875/16018.ts
+#EXTINF:0 tvg-name="Event 1" group-title="PPV Event" tvg-logo="",Event 1
+http://38.cie-eg.com:80/live/pvr2001/26875326875/114983.ts
+#EXTINF:0 tvg-name="Event 2" group-title="PPV Event" tvg-logo="",Event 2
+http://38.cie-eg.com:80/live/pvr2001/26875326875/114972.ts
+#EXTINF:0 tvg-name="Event 3" group-title="PPV Event" tvg-logo="",Event 3
+http://38.cie-eg.com:80/live/pvr2001/26875326875/114973.ts
